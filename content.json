@@ -1,0 +1,1534 @@
+{
+  "version": 3,
+  "site": {
+    "title": "Dr. Ibrahem Abboud | Anesthesiology, Neuroscience & Humanitarian Leadership",
+    "description": "Anesthesiology & ICU resident, neuroscience researcher and co-founder of Ma'ak Association for supporting cancer patients. Latakia, Syria.",
+    "brand": "Dr. Ibrahem Abboud",
+    "tagline": "Anesthesiology & ICU Resident · Neuroscience",
+    "logo": "IA",
+    "navCta": "Get in touch",
+    "footer": "© 2026 Dr. Ibrahem Abboud · Latakia, Syria"
+  },
+  "sections": [
+    {
+      "type": "hero",
+      "id": "home",
+      "visible": true,
+      "badge": "Open to research collaborations & fellowships",
+      "kicker": "Dr. Ibrahem Abboud · Anesthesiology & ICU Resident",
+      "title": "Medicine begins with *empathy*.",
+      "lead": "It is the most important quality I find in myself. It helps me feel for others, connect with them, break down barriers and build rapport, in the operating room, at the ICU bedside, in research and in the charity I co-founded.",
+      "quote": "\"My sensitive nature comes from past personal experiences that make me care deeply about healing the suffering of others.\"",
+      "buttons": [
+        {
+          "label": "Explore Ma'ak work →",
+          "href": "#/s/maak",
+          "style": "primary"
+        },
+        {
+          "label": "🔬 My research (ORCID)",
+          "href": "https://orcid.org/0000-0001-7927-5020",
+          "style": "ghost"
+        },
+        {
+          "label": "Download CV",
+          "href": "cv/Ibrahem_Abboud_CV.pdf",
+          "style": "ghost"
+        }
+      ],
+      "image": "images/profile.jpg",
+      "location": "Latakia, Syria",
+      "theme": "neuro"
+    },
+    {
+      "type": "stats",
+      "id": "stats",
+      "visible": true,
+      "items": [
+        {
+          "kicker": "Clinical",
+          "value": "900+",
+          "label": "Surgeries assisted under anesthesia"
+        },
+        {
+          "kicker": "Research",
+          "value": "5",
+          "label": "Research projects & outputs"
+        },
+        {
+          "kicker": "Learning",
+          "value": "10",
+          "label": "Courses & trainings completed"
+        },
+        {
+          "kicker": "Humanitarian",
+          "value": "10,000+",
+          "label": "Beneficiaries reached through Ma'ak"
+        }
+      ],
+      "theme": "neuro"
+    },
+    {
+      "type": "section",
+      "id": "about",
+      "nav": "About",
+      "visible": true,
+      "bg": "plain",
+      "eyebrow": "Research profile",
+      "title": "Three pillars, one purpose",
+      "subtitle": "Clinical practice, academic research and science communication, held together by a commitment to humanitarian action.",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints."
+        },
+        {
+          "type": "chips",
+          "items": [
+            {
+              "text": "Neurocritical care",
+              "style": ""
+            },
+            {
+              "text": "Neuropharmacology",
+              "style": ""
+            },
+            {
+              "text": "Blood-brain barrier",
+              "style": ""
+            },
+            {
+              "text": "Computational neuroscience",
+              "style": "v"
+            },
+            {
+              "text": "Fusion proteins",
+              "style": "v"
+            },
+            {
+              "text": "EEG monitoring",
+              "style": "v"
+            },
+            {
+              "text": "Neurodegeneration",
+              "style": ""
+            },
+            {
+              "text": "Deep brain stimulation",
+              "style": ""
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "columns": "2",
+          "variant": "card",
+          "items": [
+            {
+              "icon": "🎯",
+              "title": "Mission",
+              "text": "To use medical science for patients through new research, especially in neuroscience, neurodegenerative disease and deep brain stimulation, and to serve the sick and the vulnerable."
+            },
+            {
+              "icon": "💙",
+              "title": "Core values",
+              "text": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity"
+            }
+          ]
+        }
+      ],
+      "theme": "neuro"
+    },
+    {
+      "type": "section",
+      "id": "clinical",
+      "nav": "Clinical",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "Clinical experience",
+      "title": "Anesthesiology & Intensive Care",
+      "subtitle": "Resident at Latakia University Hospital (formerly Tishreen University Hospital) since March 2023.",
+      "blocks": [
+        {
+          "type": "timeline",
+          "items": [
+            {
+              "date": "2023",
+              "title": "Residency begins",
+              "text": "Perioperative care for diverse surgical cases, with a focus on neuropharmacology and preoperative optimization for patients with neurological or psychiatric conditions."
+            },
+            {
+              "date": "Ongoing",
+              "title": "Neuro-ICU & surgical ICU",
+              "text": "Daily neurological assessment of neurocritical patients (stroke, TBI), managing delirium and sedation-related altered consciousness; supervising first-year residents and protocol adherence."
+            },
+            {
+              "date": "Ongoing",
+              "title": "Emergency on-call",
+              "text": "Multiple-trauma cases with neurological and vital assessment in the surgical emergency department."
+            },
+            {
+              "date": "Hospital initiatives",
+              "title": "Protocols & forms",
+              "text": "Contributed to the pre-operative preparation form and hospital-specific protocols for surgical preparation."
+            }
+          ],
+          "pages": true
+        },
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "items": [
+            {
+              "icon": "🩺",
+              "title": "Procedures & volume",
+              "text": "- 900+ surgeries assisted (general, spinal, sedation)\n- 11 surgeries for critical neurological patients\n- 30+ central venous catheters\n- 70+ anesthetic lumbar punctures, plus diagnostic and therapeutic punctures",
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "🎓",
+              "title": "Teaching",
+              "text": "Clinical anesthesia lessons for 4th-year medical students: drug effects, resuscitation, airway management and clinical cases; lectures to colleagues on advanced ICU topics.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "🧠",
+              "title": "Looking ahead",
+              "text": "Advanced neuromonitoring such as EEG during surgery and in the ICU is still missing locally. I aim to turn my theoretical training in it into practice.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            }
+          ],
+          "pages": true
+        },
+        {
+          "type": "gallery",
+          "layout": "strip",
+          "columns": "3",
+          "emptyText": "",
+          "images": []
+        }
+      ],
+      "theme": "network"
+    },
+    {
+      "type": "section",
+      "id": "research",
+      "nav": "Research",
+      "visible": true,
+      "bg": "plain",
+      "eyebrow": "Research",
+      "title": "Neuroscience & molecular biology",
+      "subtitle": "Projects, interests and outputs.",
+      "blocks": [
+        {
+          "type": "callout",
+          "style": "plain",
+          "title": "🔬 My research profile",
+          "text": "All my publications and research activity in one place.",
+          "image": "",
+          "buttons": [
+            {
+              "label": "ORCID: 0000-0001-7927-5020 ↗",
+              "href": "https://orcid.org/0000-0001-7927-5020",
+              "style": "teal"
+            },
+            {
+              "label": "LinkedIn ↗",
+              "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb",
+              "style": "outline"
+            }
+          ]
+        },
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "pages": true,
+          "items": [
+            {
+              "tag": "Review · 2026",
+              "title": "IgG fusion proteins for neurological disease",
+              "text": "Narrative review on IgG fusion proteins as a blood-brain barrier-crossing platform for Alzheimer's and Parkinson's, with prospects for stroke and TBI. Focus on CD98hc, insulin and transferrin receptors. Presented orally during the ICGEB/AEC course.",
+              "chipStyle": "v",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            },
+            {
+              "tag": "In silico · 2026",
+              "title": "Novel protein design for acute stroke",
+              "text": "Collaborative design of a novel protein for acute stroke, tested in silico with computational analysis of its protein folding.",
+              "chipStyle": "v",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            },
+            {
+              "tag": "Multi-center",
+              "title": "Global Neurotrauma Outcomes Study: Spine",
+              "text": "Leader of the data collection team at Tishreen University Hospital for the NIHR Global Health Research Group on Neurotrauma.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            },
+            {
+              "tag": "Oncology",
+              "title": "Pediatric oncology records",
+              "text": "Organized and standardized the medical records of ~200 pediatric oncology patients at the Cancer Research Center to support future retrospective studies. The workflow was sustained later through Ma'ak.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            },
+            {
+              "tag": "Publication · 2023",
+              "title": "Breast cancer awareness on the Syrian coast",
+              "text": "Cross-sectional study published in Annals of Medicine & Surgery.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            },
+            {
+              "tag": "Next",
+              "title": "Neuromatch-based research project",
+              "text": "Building a computational neuroscience research project following the Neuromatch Academy course.",
+              "chipStyle": "v",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "body": ""
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Publications & links to my work"
+        },
+        {
+          "type": "cards",
+          "columns": "1",
+          "variant": "row",
+          "pages": true,
+          "filters": [],
+          "items": [
+            {
+              "id": "pub-breast-cancer-awareness",
+              "date": "2023",
+              "title": "Breast cancer awareness among women in the Syrian coast: a cross-sectional study",
+              "text": "Annals of Medicine & Surgery",
+              "cats": "",
+              "images": [],
+              "links": [],
+              "body": "",
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "id": "pub-global-spine",
+              "date": "Ongoing",
+              "title": "Global Neurotrauma Outcomes Study: Spine",
+              "text": "Leader of the data collection team at Tishreen University Hospital, with the NIHR Global Health Research Group on Neurotrauma.",
+              "cats": "",
+              "images": [],
+              "links": [],
+              "body": "",
+              "layout": "grid",
+              "cols": "3"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Recognition & outputs"
+        },
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "items": [
+            {
+              "title": "📄 Publication",
+              "text": "Annals of Medicine & Surgery, 2023."
+            },
+            {
+              "title": "🏅 Certificate of Appreciation",
+              "text": "18th Scientific Conference, Faculty of Medicine, Latakia University, for research and scientific contributions."
+            },
+            {
+              "title": "🎤 Presentations",
+              "text": "Oral presentation of the fusion protein review; participant at the 2nd Molecular Pathology Conference in Syria."
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "layout": "strip",
+          "columns": "3",
+          "emptyText": "",
+          "images": []
+        }
+      ],
+      "theme": "network"
+    },
+    {
+      "type": "section",
+      "id": "maak",
+      "nav": "Ma'ak",
+      "visible": true,
+      "bg": "violet",
+      "eyebrow": "Humanitarian leadership",
+      "title": "Ma'ak Association for Supporting Cancer Patients",
+      "subtitle": "From a student volunteer initiative in 2019 to a licensed NGO supporting cancer patients, orphans and disaster-affected families.",
+      "blocks": [
+        {
+          "type": "callout",
+          "style": "violet",
+          "title": "Co-founder & executive leader",
+          "text": "After our volunteer team \"We Care\" had to stop, I co-founded Ma'ak to keep children's cancer care alive. I handled the legal process across several governorates until we received our license (Ministry of Social Affairs and Labor, No. 2789, 22 Nov 2022).\n\nI built the core departments from scratch (Medical, HR, Media, Finance), authored the annual strategic plans, and represented the association in health-sector coordination meetings with the WHO, while staying on the ground in psychosocial sessions with children.",
+          "image": "images/maak-logo.png",
+          "buttons": [
+            {
+              "label": "Ma'ak on Facebook ↗",
+              "href": "https://www.facebook.com/share/1BnfCkTg3w/",
+              "style": "primary"
+            }
+          ],
+          "teaser": true
+        },
+        {
+          "type": "heading",
+          "text": "Impact at a glance",
+          "teaser": true
+        },
+        {
+          "type": "stats",
+          "columns": "4",
+          "items": [
+            {
+              "kicker": "",
+              "value": "10,000+",
+              "label": "Beneficiaries across all sectors"
+            },
+            {
+              "kicker": "",
+              "value": "350+",
+              "label": "Beneficiaries of the Medical Program"
+            },
+            {
+              "kicker": "",
+              "value": "1,800",
+              "label": "Chemotherapy doses provided"
+            },
+            {
+              "kicker": "",
+              "value": "220",
+              "label": "Diagnostic & follow-up tests"
+            },
+            {
+              "kicker": "",
+              "value": "1,000+",
+              "label": "Psychological support sessions"
+            },
+            {
+              "kicker": "",
+              "value": "250+",
+              "label": "Educational sessions"
+            },
+            {
+              "kicker": "",
+              "value": "390",
+              "label": "Volunteers in the structure"
+            },
+            {
+              "kicker": "",
+              "value": "2019",
+              "label": "Started as a student initiative"
+            }
+          ],
+          "teaser": true
+        },
+        {
+          "type": "heading",
+          "text": "My roles over time",
+          "teaser": false
+        },
+        {
+          "type": "timeline",
+          "items": [
+            {
+              "id": "we-care-2019",
+              "date": "2019",
+              "title": "\"We Care\" volunteer team",
+              "text": "Started with fellow 4th-year medical students, covering the needs of children in the oncology building at Latakia University Hospital (1,000+ doses annually).",
+              "body": "The beginning of the story: a volunteer team of medical students who covered the needs of children with cancer in the oncology building at Latakia University Hospital, providing more than 1,000 doses a year.\n\nWhen the team had to stop, I and fellow founders decided that children's cancer care must not stop, and that became Ma'ak.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "facts": []
+            },
+            {
+              "id": "chairman-of-the-board",
+              "date": "22 Nov 2022 – 20 Mar 2024",
+              "title": "Chairman of the Board",
+              "text": "Led the legal registration across governorates and the official launch of activities in December 2022.",
+              "body": "- Handled the complex legal process across several governorates until the association received its license from the Ministry of Social Affairs and Labor (No. 2789, 22 Nov 2022).\n- Officially launched the activities in December 2022.\n- Set the first structure of the association and its core departments.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "facts": []
+            },
+            {
+              "id": "executive-director-medical-program",
+              "date": "20 Mar 2024 – 13 Mar 2025",
+              "title": "Executive Director & Head of the Medical Program",
+              "text": "Built the medical program structure, managed medical files and treatment services, oversaw ~20 department heads, and developed the 2024 and 2025 annual strategic plans.",
+              "body": "- Established the administrative structure and work plan of the Medical Program.\n- Managed medical files and diagnostic and treatment services.\n- Developed the annual strategic plans for 2024 and 2025.\n- Set up the administrative structure of all departments (Medical, HR, Media, Finance), and designed work procedures, policies and implementation mechanisms.\n- Represented the association in health-sector coordination meetings with the World Health Organization.\n- Coordinated partnerships and collaborations with partners and donors.\n\nI worked with more than 250 volunteers at different management levels and supervised about 20 department heads, while staying present on the ground with the volunteers, and setting aside time to be with the children in psychological support sessions.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "facts": []
+            },
+            {
+              "id": "board-advisor-strategic-planning",
+              "date": "13 Mar 2025 – 23 Apr 2026",
+              "title": "Board Advisor & Strategic Planning Director",
+              "text": "Authored the main developmental plan (60 worksheets), designed policies and procedures, and coordinated partners and donors.",
+              "body": "- Authored the association's main developmental plan, which consisted of 60 worksheets.\n- Designed policies and procedures and work mechanisms.\n- Coordinated partners and donors, and supported project design.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "facts": []
+            },
+            {
+              "id": "board-treasurer-project-manager",
+              "date": "23 Apr 2026 – Present",
+              "title": "Board Treasurer & Project Manager",
+              "text": "Managing finances and project delivery across health, psychosocial, educational and relief sectors.",
+              "body": "Managing the association's finances and the delivery of projects across the health, psychosocial support, educational and relief sectors, with a focus on documentation and transparency.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": [],
+              "facts": []
+            }
+          ],
+          "teaser": false,
+          "pages": true
+        },
+        {
+          "type": "heading",
+          "text": "Projects I led",
+          "teaser": false
+        },
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "pages": true,
+          "filters": [
+            {
+              "key": "medical",
+              "label": "Medical"
+            },
+            {
+              "key": "psy",
+              "label": "Psychosocial"
+            },
+            {
+              "key": "edu",
+              "label": "Education"
+            },
+            {
+              "key": "relief",
+              "label": "Relief"
+            },
+            {
+              "key": "aware",
+              "label": "Awareness"
+            }
+          ],
+          "items": [
+            {
+              "id": "support-cancer-patients-orphans",
+              "title": "Support for Cancer Patients & Orphans",
+              "cats": "medical, relief, psy",
+              "date": "Feb–Apr 2026",
+              "tag": "$10,000 · Rahma Worldwide & Syrian American Council",
+              "chipStyle": "v",
+              "text": "Medical treatment and diagnostics, psychological support events, and orphan support (education grants, food baskets, holiday clothing).",
+              "facts": [
+                {
+                  "v": "43",
+                  "l": "patients"
+                },
+                {
+                  "v": "133",
+                  "l": "medical services"
+                },
+                {
+                  "v": "144",
+                  "l": "children at events"
+                },
+                {
+                  "v": "15",
+                  "l": "wigs"
+                },
+                {
+                  "v": "18",
+                  "l": "education grants"
+                },
+                {
+                  "v": "60",
+                  "l": "orphan families"
+                }
+              ],
+              "body": "Funded with $10,000 by Rahma Worldwide and the Syrian American Council, and implemented from February to April 2026 across three sectors.\n\n**1. Medical treatment and diagnostics**\n43 children and adult patients benefited, with a total of 133 medical services for cancer treatment.\n\n**2. Psychological support**\n- Six events for children with cancer and orphans, reaching 144 children.\n- Adult cancer patients were visited and greeted at the hospital during holiday treatment periods.\n- 15 wigs were provided for female patients.\n\n**3. Orphan support**\n- Education: cash grants for 18 children to contribute to tuition fees and stationery.\n- Relief: food baskets and meals for 60 orphan families.\n- Clothing: holiday clothes for 38 children.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "dr-hala-saeed-project",
+              "title": "Dr. Hala Saeed's Charitable Project",
+              "cats": "relief",
+              "date": "Feb 2023",
+              "tag": "Latakia Governorate · Syria Trust · Souria Btjmana",
+              "chipStyle": "v",
+              "text": "Launched on 8 Feb 2023 after the earthquake, in memory of the doctors who lost their lives. Food, medicine, shelter and relief supplies, while still supporting cancer patients.",
+              "facts": [
+                {
+                  "v": "~4,000",
+                  "l": "beneficiaries"
+                },
+                {
+                  "v": "475",
+                  "l": "food baskets"
+                },
+                {
+                  "v": "1,305",
+                  "l": "infant formula"
+                },
+                {
+                  "v": "1,257",
+                  "l": "clothing"
+                }
+              ],
+              "body": "",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "supporting-empowering-children",
+              "title": "Supporting & Empowering Children with Cancer",
+              "cats": "psy, edu",
+              "date": "UNHCR · Syria Trust for Development",
+              "text": "Psychosocial and recreational support, educational support, and awareness sessions for the families of children with cancer.",
+              "facts": [],
+              "body": "",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "psychological-support-room",
+              "title": "Psychological Support Room Rehabilitation",
+              "cats": "psy",
+              "date": "Violet Organization · ActionAid",
+              "tag": "$1,000",
+              "chipStyle": "v",
+              "text": "Turned a gloomy hospital room into a safe, colorful activity space for children with cancer with a very small budget.",
+              "facts": [],
+              "body": "An initiative supported by Violet Organization and ActionAid to rehabilitate the children's cancer activity room at Latakia University Hospital.\n\nOur team converted a gloomy room into a safe and colorful space for children with cancer with funding of only $1,000. Add the before and after photos here.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "educational-sessions",
+              "title": "Educational Sessions Program",
+              "cats": "edu",
+              "date": "Ongoing",
+              "text": "Closing learning gaps caused by long treatment, at the headquarters, in hospital or at home. Children who completed middle and high school certificates in 2024 were honored.",
+              "facts": [
+                {
+                  "v": "250+",
+                  "l": "sessions"
+                },
+                {
+                  "v": "43",
+                  "l": "children (5-15 yrs)"
+                }
+              ],
+              "body": "**Objectives**\n- Compensating for learning loss and closing the educational gaps caused by the exhausting treatment periods.\n- Stimulating the cognitive abilities of children who have completely dropped out of school and preparing them to return to education after recovery.\n- Enhancing life skills for children.\n\nSessions are delivered at the association's headquarters, at Latakia University Hospital, or at the child's home. The total exceeded 250 sessions, in addition to support for several adolescent patients in middle school.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "medical-program",
+              "title": "Medical Program",
+              "cats": "medical",
+              "date": "Dec 2022 – 2026",
+              "text": "Free chemotherapy and diagnostics (PET, MRI, CT, tumor markers, histopathology with IHC, bone marrow and genetic testing) for pediatric and adult cancer patients.",
+              "facts": [
+                {
+                  "v": "350+",
+                  "l": "beneficiaries"
+                },
+                {
+                  "v": "1,800",
+                  "l": "chemo doses"
+                },
+                {
+                  "v": "220",
+                  "l": "tests"
+                }
+              ],
+              "body": "",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "childhood-cancer-awareness",
+              "title": "Childhood Cancer Awareness Campaign",
+              "cats": "aware",
+              "date": "Sept 2024",
+              "text": "Global Childhood Cancer Awareness Month campaign covering eight schools and several children's activity centers, supported by a media campaign.",
+              "facts": [
+                {
+                  "v": "8",
+                  "l": "schools"
+                }
+              ],
+              "body": "",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "stronger-than-cancer",
+              "title": "\"You Are Stronger Than Cancer\" Campaign",
+              "cats": "psy, aware",
+              "date": "Ongoing",
+              "text": "Launched at the Cancer Survivor Ceremony to highlight survivor stories and give hope and determination to current patients.",
+              "facts": [],
+              "body": "",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "coastal-disaster-relief",
+              "title": "Coastal Disaster Relief",
+              "cats": "relief",
+              "date": "2024 – 2025",
+              "text": "Relief aid for victims of multiple disasters in the Syrian coastal region, including necessities for the elderly and children.",
+              "facts": [
+                {
+                  "v": "415",
+                  "l": "food baskets"
+                },
+                {
+                  "v": "650",
+                  "l": "hygiene kits"
+                },
+                {
+                  "v": "200",
+                  "l": "families clothed"
+                }
+              ],
+              "body": "Relief aid was secured for people in need and for victims of multiple disasters in the Syrian coastal region in 2024 and 2025: 415 food baskets, 650 hygiene kits, and clothing for 200 families, as well as necessities for the elderly and children, including milk and diapers.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            },
+            {
+              "id": "celebrations-events",
+              "title": "Celebrations & Recreational Events",
+              "cats": "psy",
+              "date": "2023 – 2026",
+              "text": "Christmas, Eid al-Fitr, Eid al-Adha and World Cancer Day events for children with cancer and orphans, with partner organizations, plus yoga and sports activities.",
+              "facts": [
+                {
+                  "v": "9",
+                  "l": "events in 2025-26"
+                }
+              ],
+              "body": "Events were held on different occasions: Christmas, Eid al-Fitr, Eid al-Adha, World Cancer Day and other cultural events, for children with cancer and orphans.\n\nThe association collaborated with civil society organizations such as the Al-Ikhaa Family Association, Mosaic Association and the Public Children's Library.",
+              "images": [],
+              "layout": "grid",
+              "cols": "3",
+              "links": []
+            }
+          ],
+          "teaser": false
+        },
+        {
+          "type": "cards",
+          "columns": "1",
+          "variant": "card",
+          "items": [
+            {
+              "title": "Community health activities",
+              "text": "Regular blood donation campaigns (about 3 per year), medical points at public events, pharmaceutical support to medical points during the earthquake response, and infection-prevention awareness with the Syrian Arab Red Crescent.",
+              "id": "community-health",
+              "body": "- Regular blood donation campaigns (approximately 3 donation participations annually).\n- Medical points at several events, including the \"Mon Christmas\" event.\n- Pharmaceutical support for some medical points during the earthquake response.\n- Charity exhibitions, with proceeds supporting the association's children.\n- Awareness activities on personal hygiene and infection prevention, in cooperation with the Syrian Arab Red Crescent.",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "title": "Management & humanitarian training (UNDP CEP · WHO · UNICEF · GOPA-DERD)",
+              "text": "Managing civil society organizations, financial and project management, Psychological First Aid, psychosocial support, parental care, life skills, initiative and disaster management.",
+              "id": "management-training",
+              "body": "",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3"
+            }
+          ],
+          "teaser": false,
+          "pages": true
+        },
+        {
+          "type": "heading",
+          "text": "Photos",
+          "teaser": false
+        },
+        {
+          "type": "gallery",
+          "layout": "strip",
+          "columns": "3",
+          "emptyText": "",
+          "images": [],
+          "teaser": false
+        }
+      ],
+      "theme": "human",
+      "page": true,
+      "teaserText": "Roles by date, every project with photos and numbers, and the story behind each one: all on the full Ma'ak page.",
+      "teaserButton": "Open the full Ma'ak page →"
+    },
+    {
+      "type": "section",
+      "id": "skills",
+      "nav": "Skills",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "Technical & laboratory",
+      "title": "Skills",
+      "subtitle": "From wet-lab protein work to sequence analysis and neural modeling.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "items": [
+            {
+              "title": "🧬 Molecular biology",
+              "chips": "Recombinant plasmid insertion (E. coli), Selective agar culture, Colony PCR, Gel electrophoresis, Cloning"
+            },
+            {
+              "title": "🔬 Cell culture & analysis",
+              "chips": "Aseptic mammalian culture, Cell counting, Transient transfection (GFP / mCherry / GH), Fluorescence microscopy, Plate reader, Flow cytometry"
+            },
+            {
+              "title": "🧪 Protein analysis",
+              "chips": "Cell lysis, FPLC (ÄKTA), Affinity purification, Bradford, SDS-PAGE, Western blot, Sandwich ELISA, CBA"
+            },
+            {
+              "title": "💻 Bioinformatics",
+              "chipStyle": "v",
+              "chips": "NCBI · EBI · UniProt · PubMed, Linux & CLI, BLAST, Clustal Omega · MAFFT · MUSCLE · T-Coffee · COBALT, Jalview · WebLogo, Phylogenetics, VCF · HGVS · Ensembl VEP"
+            },
+            {
+              "title": "🧠 Neuroscience & modeling",
+              "chipStyle": "v",
+              "chips": "Neurophysiology & neuroanatomy, Neuroplasticity & neurocircuitry, fMRI & EEG principles, Python, GLMs · Dynamical systems · Deep learning · RL"
+            },
+            {
+              "title": "🗣️ Communication",
+              "chips": "Clinical teaching, Scientific presentation, Patient communication, Debate training, Dialogue facilitation"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Languages"
+        },
+        {
+          "type": "bars",
+          "items": [
+            {
+              "label": "Arabic",
+              "note": "Native",
+              "value": "100"
+            },
+            {
+              "label": "English",
+              "note": "C1",
+              "value": "85"
+            },
+            {
+              "label": "German",
+              "note": "A2",
+              "value": "35"
+            }
+          ]
+        }
+      ],
+      "theme": "network"
+    },
+    {
+      "type": "section",
+      "id": "training",
+      "nav": "Training",
+      "visible": true,
+      "bg": "plain",
+      "eyebrow": "Professional development",
+      "title": "Courses & training",
+      "subtitle": "Online and on-site programs across neuroscience, critical care, bioinformatics, leadership and humanitarian work. Open any course to see the certificate and photos.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": "1",
+          "variant": "row",
+          "filters": [
+            {
+              "key": "neuro",
+              "label": "Neuroscience"
+            },
+            {
+              "key": "bio",
+              "label": "Biotech & bioinformatics"
+            },
+            {
+              "key": "clin",
+              "label": "Clinical & critical care"
+            },
+            {
+              "key": "lead",
+              "label": "Leadership & management"
+            },
+            {
+              "key": "hum",
+              "label": "Humanitarian & psychosocial"
+            },
+            {
+              "key": "med",
+              "label": "Other medical"
+            }
+          ],
+          "items": [
+            {
+              "date": "Sep 2026",
+              "cats": "bio",
+              "title": "Fusion Protein Biotechnology: Design, Application and Innovation",
+              "text": "Atomic Energy Commission of Syria & ICGEB · Damascus · 7.5 h theory + 20 h practical. Cloning, mammalian cell culture, FPLC purification, Western blot, ELISA.",
+              "id": "tr-fusion-protein-biotechnology-design-appl",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Jul–Sep 2026",
+              "cats": "bio",
+              "title": "Introduction to Bioinformatics (IBT2026)",
+              "text": "African Bioinformatics Institute & AfriGen-D · 72-hour online program: databases, Linux, alignment, phylogenetics, genomics.",
+              "id": "tr-introduction-to-bioinformatics-ibt2026",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Jul 2026",
+              "cats": "neuro",
+              "title": "Computational Neuroscience",
+              "text": "Neuromatch Academy · Model fitting, GLMs, dimensionality reduction, deep learning, dynamical systems, Bayesian decisions, reinforcement learning, network causality.",
+              "id": "tr-computational-neuroscience",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Jun 2026",
+              "cats": "neuro",
+              "title": "Digital Brain Twins in Clinical Research",
+              "text": "Charité · Online",
+              "id": "tr-digital-brain-twins-in-clinical-research",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Nov 2025",
+              "cats": "clin",
+              "title": "Brain Stroke and Neuro ICU",
+              "text": "SAMS Institute · On-site · ASPECTS, mRS, NIHSS, intensive care for stroke patients.",
+              "id": "tr-brain-stroke-and-neuro-icu",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Aug 2025",
+              "cats": "clin",
+              "title": "Critical Care Course (24 hours)",
+              "text": "On-site · ICU liberation, pain and agitation, delirium, sedation, sleep promotion, mechanical ventilation, sepsis.",
+              "id": "tr-critical-care-course-24-hours",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Jul 2024",
+              "cats": "neuro, hum",
+              "title": "Psychological First Aid",
+              "text": "Johns Hopkins University · Online",
+              "id": "tr-psychological-first-aid",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Dec 2022",
+              "cats": "neuro",
+              "title": "Fundamental Neuroscience for Neuroimaging",
+              "text": "Johns Hopkins University · Online",
+              "id": "tr-fundamental-neuroscience-for-neuroimagin",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Feb 2021",
+              "cats": "neuro",
+              "title": "Medical Neuroscience",
+              "text": "Duke University · Online",
+              "id": "tr-medical-neuroscience",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "date": "Dec 2020",
+              "cats": "neuro, hum",
+              "title": "Childhood Adversity: Impact of Maltreatment on Mental Health",
+              "text": "University College London · Online",
+              "id": "tr-childhood-adversity-impact-of-maltreatme",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "id": "tr-parliamentary-debate-trainers-training",
+              "date": "2024",
+              "cats": "lead",
+              "title": "Parliamentary debate trainers' training",
+              "text": "Training that prepared me to become a debate trainer and then a debater.",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "id": "tr-dialogue-facilitation-training",
+              "date": "2024",
+              "cats": "lead",
+              "title": "Dialogue facilitation training",
+              "text": "Training in designing and facilitating dialogue sessions, which led to my role as a dialogue facilitator.",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "id": "tr-management-project-training-for-civil-so",
+              "date": "",
+              "cats": "lead",
+              "title": "Management & project training for civil society",
+              "text": "Managing civil society organizations, financial and project management, initiative and disaster management (UNDP CEP, WHO, UNICEF and GOPA-DERD programs).",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            },
+            {
+              "id": "tr-psychosocial-support-parental-care-life-",
+              "date": "",
+              "cats": "hum",
+              "title": "Psychosocial support, parental care & life skills",
+              "text": "Trainings for working with children and families in psychosocial support, parental care and life skills.",
+              "images": [],
+              "links": [],
+              "layout": "grid",
+              "cols": "3",
+              "body": ""
+            }
+          ],
+          "pages": true
+        },
+        {
+          "type": "heading",
+          "text": "Education"
+        },
+        {
+          "type": "cards",
+          "columns": "1",
+          "variant": "card",
+          "items": [
+            {
+              "date": "2015 – 2022 · Latakia",
+              "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
+              "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years."
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "text": "Reading & self-study"
+        },
+        {
+          "type": "text",
+          "text": "Neuroscience and neural modeling books, and further online and on-site courses, will be listed here."
+        }
+      ],
+      "theme": "network"
+    },
+    {
+      "type": "section",
+      "id": "teaching",
+      "nav": "Teaching",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "Teaching, outreach & leadership",
+      "title": "Sharing knowledge",
+      "subtitle": "Teaching, science communication, debate, dialogue and international engagement.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "pages": true,
+          "items": [
+            {
+              "icon": "🌐",
+              "title": "Neuromatch Ambassador",
+              "text": "Communications & Outreach, since Sept 2026. Representing the Academy to prospective students and giving talks to universities and community groups.",
+              "id": "neuromatch-ambassador",
+              "body": "Representing Neuromatch Academy to prospective students by answering inquiries about the programs and sharing the student experience.\n\nThe role also involves delivering virtual or in-person talks to universities and community groups to explain the Academy's offerings. It reflects my drive to not only learn neuroscience but also to help spread this knowledge and make it accessible to a wider community.",
+              "links": [
+                {
+                  "label": "Neuromatch ambassadors ↗",
+                  "url": "https://neuromatch.io/ambassadors/"
+                }
+              ],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "🌊",
+              "title": "Mediterranean Student Summit 5",
+              "text": "Speaker & student representative, Urbino, Italy (Sept 2026). Presented on intercultural dialogue on campus and now coordinates the implementation of the summit recommendations at Latakia University.",
+              "id": "mediterranean-student-summit",
+              "body": "Represented Latakia University and Syria by delivering a presentation on intercultural dialogue on campus, in Urbino, Italy (22–24 Sept 2026).\n\nI contributed to drafting the initial summit recommendations and participated in follow-up online meetings to finalize them. I am now assigned to coordinate with the university administration to implement these recommendations and to organize future intercultural dialogue activities on campus.",
+              "links": [],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "🎙️",
+              "title": "Parliamentary debate trainer",
+              "text": "2024. About 40 training hours for two cohorts on critical thinking, logic and structured argumentation, including the Golgi–Cajal debate as a lesson from neuroscience history.",
+              "id": "debate-trainer",
+              "body": "About 40 training hours delivered to two cohorts (25 trainees), from May to November 2024, focusing on critical thinking, logical reasoning and structured argumentation.\n\nI taught the trainees not only debate techniques, but also how this kind of critical thinking applies to real life, especially in science, as in the Golgi–Cajal debate, which laid the foundations of modern neuroscience.",
+              "links": [],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "🤝",
+              "title": "Dialogue facilitator",
+              "text": "National Team for Facilitating and Managing Dialogue Sessions (2024). Designed and facilitated 6 sessions; now working to reactivate student dialogue at Latakia University.",
+              "id": "dialogue-facilitator",
+              "body": "Member of the National Team for Facilitating and Managing Dialogue Sessions (March–December 2024). I designed outlines and facilitated dialogue sessions on student and community issues, and documented others for the program.\n\nI am now coordinating with former team members to reactivate student dialogue sessions at Latakia University in the post-war context.",
+              "links": [],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "👨‍🏫",
+              "title": "Medical education",
+              "text": "Lessons for 4th-year students on pharmacology, resuscitation, airway management and clinical cases.",
+              "id": "tc-medical-education",
+              "body": "",
+              "links": [],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            },
+            {
+              "icon": "📣",
+              "title": "Science communication",
+              "text": "Sharing medical knowledge through Osmosis and neuroscience through the Neuromatch ambassador role.",
+              "id": "tc-science-communication",
+              "body": "",
+              "links": [],
+              "images": [],
+              "layout": "grid",
+              "cols": "3"
+            }
+          ]
+        },
+        {
+          "type": "gallery",
+          "layout": "strip",
+          "columns": "3",
+          "emptyText": "",
+          "images": []
+        }
+      ],
+      "theme": "network"
+    },
+    {
+      "type": "section",
+      "id": "gallery",
+      "nav": "Gallery",
+      "visible": true,
+      "bg": "plain",
+      "eyebrow": "Moments",
+      "title": "Gallery",
+      "subtitle": "Documentation photos, organized by area of work. Open an album to see all its photos.",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "pages": true,
+          "filters": [
+            {
+              "key": "clinical",
+              "label": "Clinical"
+            },
+            {
+              "key": "teaching",
+              "label": "Teaching"
+            },
+            {
+              "key": "maak",
+              "label": "Ma'ak"
+            },
+            {
+              "key": "training",
+              "label": "Trainings & research"
+            },
+            {
+              "key": "civic",
+              "label": "Debate, dialogue & summits"
+            }
+          ],
+          "items": [
+            {
+              "id": "anesthesia-icu",
+              "title": "Anesthesia & ICU",
+              "cats": "clinical",
+              "text": "Daily work in the operating room and the intensive care unit.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "neurosurgery",
+              "title": "Neurosurgical operations",
+              "cats": "clinical",
+              "text": "Taking part in operations for patients with neurological disease.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "teaching-students",
+              "title": "Teaching anesthesia students",
+              "cats": "teaching",
+              "text": "Clinical lessons and lectures at the anesthesia department.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "maak-activities",
+              "title": "Ma'ak: activities with children",
+              "cats": "maak",
+              "text": "Psychosocial support sessions and activities with children with cancer.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "maak-room",
+              "title": "Ma'ak: rehabilitating the support room",
+              "cats": "maak",
+              "text": "The room before and after rehabilitation.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "maak-events",
+              "title": "Ma'ak: events & campaigns",
+              "cats": "maak",
+              "text": "Celebrations, awareness campaigns and community activities.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "maak-team",
+              "title": "Ma'ak: team & volunteers",
+              "cats": "maak",
+              "text": "The people behind the association.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "damascus-course",
+              "title": "Fusion protein course, Damascus",
+              "cats": "training",
+              "text": "Lab work, techniques and the team that designed a protein.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "conferences",
+              "title": "Conferences & presentations",
+              "cats": "training",
+              "text": "Scientific conferences and oral presentations.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "summit-urbino",
+              "title": "Mediterranean Student Summit, Urbino",
+              "cats": "civic",
+              "text": "Representing Latakia University and Syria.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "debate-training",
+              "title": "Debate training",
+              "cats": "civic",
+              "text": "Training sessions and friendly debates.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            },
+            {
+              "id": "dialogue-sessions",
+              "title": "Dialogue facilitation sessions",
+              "cats": "civic",
+              "text": "Interactive dialogue sessions and trainings.",
+              "images": [],
+              "layout": "masonry",
+              "cols": "3",
+              "links": [],
+              "facts": [],
+              "body": ""
+            }
+          ]
+        }
+      ],
+      "theme": "neuro"
+    },
+    {
+      "type": "section",
+      "id": "future",
+      "nav": "Plans",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "What's next",
+      "title": "Plans & direction",
+      "subtitle": "",
+      "blocks": [
+        {
+          "type": "cards",
+          "columns": "3",
+          "variant": "card",
+          "items": [
+            {
+              "icon": "🔭",
+              "title": "Neuroscience research",
+              "text": "Move to larger research labs to take my goals to the next level, building toward PhD research in cognitive neuroscience."
+            },
+            {
+              "icon": "⚡",
+              "title": "Applied neuromonitoring",
+              "text": "Bring EEG-based monitoring into the operating room and the ICU."
+            },
+            {
+              "icon": "🌱",
+              "title": "Scaling impact",
+              "text": "Keep expanding Ma'ak's model to other hospitals and governorates, and continue spreading medical and neuroscience knowledge."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "style": "plain",
+          "title": "My approach",
+          "text": "What matters is not only the quantity of what I achieve but what I manage to accomplish despite difficulties. Whether resources are scarce or plentiful, I adapt to reality and invest everything available to multiply the result. In Ma'ak's first three years we worked with very limited funding and still reached thousands.",
+          "image": "",
+          "buttons": []
+        }
+      ],
+      "theme": "neuro"
+    },
+    {
+      "type": "contact",
+      "id": "contact",
+      "visible": true,
+      "title": "Let's connect",
+      "text": "Open to collaborations in neuroscience research, computational and biological data science, fellowships, and humanitarian health initiatives.",
+      "links": [
+        {
+          "icon": "✉️",
+          "label": "Personal email",
+          "value": "ibrahemabboud97th@gmail.com",
+          "href": "mailto:ibrahemabboud97th@gmail.com"
+        },
+        {
+          "icon": "🎓",
+          "label": "Academic email",
+          "value": "ibrahem.a.abboud@latakia-univ.edu.sy",
+          "href": "mailto:ibrahem.a.abboud@latakia-univ.edu.sy"
+        },
+        {
+          "icon": "📞",
+          "label": "Phone / WhatsApp",
+          "value": "+963 997 891 260",
+          "href": "tel:+963997891260"
+        },
+        {
+          "icon": "💼",
+          "label": "LinkedIn",
+          "value": "ibrahem-abboud",
+          "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb"
+        },
+        {
+          "icon": "📘",
+          "label": "Facebook",
+          "value": "Ibrahem Adnan Abboud",
+          "href": "https://www.facebook.com/ibrahem.adnan.abboud?mibextid=ZbWKwL"
+        },
+        {
+          "icon": "🆔",
+          "label": "ORCID",
+          "value": "0000-0001-7927-5020",
+          "href": "https://orcid.org/0000-0001-7927-5020"
+        }
+      ],
+      "cvTitle": "Curriculum Vitae",
+      "cvText": "The up-to-date CV in PDF format, for fellowships and applications.",
+      "cvLabel": "Download CV (PDF)",
+      "cvHref": "cv/Ibrahem_Abboud_CV.pdf"
+    }
+  ]
+}

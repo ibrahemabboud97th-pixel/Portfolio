@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Ibrahem Abboud</title>
+<meta name="description" content="Anesthesiology & ICU resident, neuroscience researcher and co-founder of Ma'ak Association. Latakia, Syria.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230e9aa7'/><text x='50' y='66' font-size='48' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'>IA</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --deep:#06303b; --ocean:#0a5d6b; --teal:#0e9aa7; --aqua:#2dd4c5; --foam:#8be0c8;
+  --violet:#7c6fd6; --lilac:#ebe8fb; --mist:#dff6f3; --ink:#0f2a33; --muted:#4d6d77;
+  --line:#c4e8e6; --radius:20px; --shadow:0 10px 30px -14px rgba(6,70,80,.3);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background:linear-gradient(180deg,#c9f2ee 0%,#e1f8f5 35%,#d3f1f1 70%,#e6f7f6 100%);background-attachment:fixed}
+#neurons{position:fixed;inset:0;z-index:0;pointer-events:none}
+header,main,footer,#detail{position:relative;z-index:1}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:'Sora','Inter',sans-serif;line-height:1.2;color:var(--deep)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.wrap.narrow{max-width:880px}
+section{padding:84px 0;position:relative}
+section.bg-alt{background:rgba(255,255,255,.55)}
+section.bg-violet{background:linear-gradient(180deg,rgba(235,232,251,.75),rgba(223,246,243,.4))}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.bg-violet .eyebrow{color:var(--violet)}
+.sec-title{font-size:clamp(1.7rem,4vw,2.4rem);margin-bottom:12px}
+.sec-sub{color:var(--muted);max-width:720px;margin-bottom:34px}
+.blk{margin-top:26px}.blk:first-child{margin-top:0}
+.grid{display:grid;gap:22px}
+.g1{grid-template-columns:1fr}
+.g2{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.card{background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);transition:transform .25s}
+.card:hover{transform:translateY(-4px)}
+.card.clk{cursor:pointer}
+.card h3{font-size:1.1rem;margin-bottom:8px}
+.rt p{margin-bottom:10px}.rt p:last-child{margin-bottom:0}
+.rt ul{padding-left:18px;margin-bottom:10px}
+.rt a{color:var(--teal);font-weight:600;text-decoration:underline}
+.card .rt,.card .rt li{font-size:.92rem;color:var(--muted)}
+.icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:14px;background:linear-gradient(135deg,rgba(14,154,167,.18),rgba(124,111,214,.2))}
+.chip{display:inline-block;font-size:.72rem;font-weight:600;padding:4px 11px;border-radius:99px;background:#eefcfb;color:var(--ocean);border:1px solid var(--line)}
+.chip.v{background:var(--lilac);color:#4b3fb0;border-color:#d8d2f7}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:14px;font-weight:600;font-size:.95rem;border:0;cursor:pointer;transition:.2s;font-family:inherit}
+.btn-primary{background:linear-gradient(135deg,#fff,#d9fffa);color:var(--deep);box-shadow:0 8px 22px -8px rgba(6,48,59,.5)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-teal{background:linear-gradient(135deg,var(--teal),var(--aqua));color:#04252c}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.25)}
+.btn-outline{background:transparent;border:1.5px solid var(--teal);color:var(--teal)}
+.btn-outline:hover{background:var(--teal);color:#fff}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(223,246,243,.9);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.logo{flex:none;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--teal),var(--violet));color:#fff;display:grid;place-items:center;font-family:'Sora';font-weight:700;font-size:.95rem}
+.brand b{display:block;font-family:'Sora';font-size:.95rem;color:var(--deep);white-space:nowrap}
+.brand small{display:block;font-size:.7rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav ul{display:flex;gap:2px;list-style:none}
+nav a{display:block;padding:8px 10px;font-size:.82rem;font-weight:500;color:var(--muted);border-radius:10px;white-space:nowrap;transition:.2s}
+nav a:hover,nav a.active{color:var(--teal);background:rgba(14,154,167,.12)}
+.nav-cta{white-space:nowrap;padding:10px 20px}
+.burger{display:none;background:none;border:0;width:42px;height:42px;cursor:pointer;border-radius:10px}
+.burger span{display:block;width:22px;height:2px;background:var(--deep);margin:5px auto;border-radius:2px;transition:.25s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:1100px){
+  .burger{display:block}.nav-cta{display:none}
+  nav{position:absolute;top:70px;left:0;right:0;background:#e3f8f5;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .35s}
+  nav.open{max-height:80vh;overflow-y:auto}
+  nav ul{flex-direction:column;padding:10px 20px 20px}
+  nav a{padding:12px 14px;font-size:.95rem}
+}
+
+/* hero + stats */
+.hero{padding:80px 0 120px;color:#fff;overflow:hidden;
+  background:radial-gradient(520px 380px at 88% 8%,rgba(124,111,214,.38),transparent 60%),radial-gradient(520px 400px at 8% 95%,rgba(139,224,200,.4),transparent 60%),linear-gradient(160deg,rgba(8,92,106,.93),rgba(14,154,167,.9) 55%,rgba(45,212,197,.85))}
+.hero-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:center}
+.hero .badge{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:600;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:#fff;animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.7)}70%{box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+.hero h1{color:#fff;font-size:clamp(2.1rem,5.6vw,3.6rem);margin-bottom:18px}
+.hero h1 span{color:#d9fffa;text-shadow:0 0 28px rgba(255,255,255,.45)}
+.hero .kicker{font-family:'Sora';font-weight:700;font-size:1.05rem;color:#d9fffa;margin-bottom:6px}
+.hero .lead{color:#eafffd;font-size:1.06rem;max-width:620px;margin-bottom:22px}
+.quote{border-left:3px solid #d9fffa;padding:6px 0 6px 16px;margin-bottom:28px;max-width:600px;color:#f1fffe;font-style:italic;font-size:.96rem}
+.hero .btns{margin-top:0}
+.avatar{position:relative;width:min(360px,82%);aspect-ratio:1;margin:0 auto;border-radius:36% 64% 58% 42% / 42% 40% 60% 58%;background:linear-gradient(135deg,#fff,var(--violet));padding:6px;animation:morph 14s ease-in-out infinite;box-shadow:0 30px 60px -25px rgba(0,50,60,.6)}
+.avatar .in{position:relative;width:100%;height:100%;border-radius:inherit;background:var(--ocean);display:grid;place-items:center;overflow:hidden;font-family:'Sora';font-size:4.5rem;font-weight:700;color:#d9fffa}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+@keyframes morph{50%{border-radius:58% 42% 40% 60% / 56% 60% 40% 44%}}
+.loc{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);background:#fff;color:var(--deep);font-size:.75rem;font-weight:600;padding:7px 14px;border-radius:99px;box-shadow:var(--shadow);white-space:nowrap}
+.wave{position:absolute;bottom:-1px;left:0;width:100%;height:70px}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.avatar{order:-1;width:min(250px,72%)}.hero{padding:56px 0 100px}}
+.stats{margin-top:-52px;padding-bottom:10px;position:relative;z-index:2}
+.stats .grid{background:rgba(255,255,255,.96);border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line);padding:26px;gap:0}
+.stat{text-align:center;padding:6px 14px}
+.stats .stat+.stat{border-left:1px dashed var(--line)}
+.stat small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--violet);margin-bottom:4px}
+.stat b{display:block;font-family:'Sora';font-size:1.9rem;background:linear-gradient(135deg,var(--teal),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.82rem;color:var(--muted)}
+.card.stat{padding:20px 14px}
+@media(max-width:700px){.stats .stat+.stat{border-left:0}.stats .grid{gap:14px}}
+
+/* blocks */
+.sub-h{font-size:1.35rem;margin:36px 0 0}
+.blk-heading{margin-top:44px}
+.timeline{position:relative;padding-left:30px}
+.timeline::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--teal),var(--violet))}
+.t-item{position:relative;margin-bottom:26px}
+.t-item::before{content:"";position:absolute;left:-30px;top:6px;width:18px;height:18px;border-radius:50%;background:#fff;border:4px solid var(--teal)}
+.t-item:nth-child(even)::before{border-color:var(--violet)}
+.t-date{font-size:.78rem;font-weight:700;color:var(--teal);letter-spacing:.04em}
+.t-item h4{font-size:1.05rem;margin:2px 0 6px}
+.t-item .rt{font-size:.92rem;color:var(--muted)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filter{padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.82rem;color:var(--muted);cursor:pointer;transition:.2s;font-family:inherit}
+.filter.active,.filter:hover{background:var(--teal);color:#fff;border-color:var(--teal)}
+.hide{display:none!important}
+.item{display:flex;flex-direction:column;gap:6px}
+.item .cimg{position:relative;height:160px;border-radius:14px;overflow:hidden;margin-bottom:8px;background:linear-gradient(135deg,var(--lilac),#d6f5f2)}
+.item .cimg img{width:100%;height:100%;object-fit:cover}
+.item .cimg .more{position:absolute;right:8px;bottom:8px;background:rgba(6,48,59,.75);color:#fff;font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:99px}
+.nums{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:auto;padding-top:12px;border-top:1px dashed var(--line)}
+.nums b{color:var(--teal);font-family:'Sora'}
+.nums span{font-size:.8rem;color:var(--muted)}
+.more-l{display:inline-block;margin-top:10px;color:var(--teal);font-weight:600;font-size:.86rem}
+.tr{display:flex;gap:16px;align-items:flex-start;background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.tr.clk{cursor:pointer}
+.tr .yr{flex:none;width:96px;font-family:'Sora';font-weight:700;font-size:.8rem;color:var(--violet);padding-top:2px}
+.tr b{display:block;font-size:.95rem;color:var(--deep)}
+.tr .rt{font-size:.84rem;color:var(--muted)}
+.rows{display:grid;gap:12px}
+.callout{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:center;border-radius:28px;padding:30px;background:linear-gradient(135deg,rgba(255,255,255,.95),rgba(235,232,251,.95));border:1px solid var(--line);box-shadow:var(--shadow)}
+.callout.c-violet{background:linear-gradient(135deg,#4b3fb0,var(--violet) 40%,var(--teal));color:#fff;border:0;padding:38px}
+.callout.c-gradient{background:linear-gradient(135deg,var(--ocean),var(--teal) 60%,var(--aqua));color:#fff;border:0;padding:38px}
+.callout.c-violet h3,.callout.c-gradient h3{color:#fff}
+.callout h3{font-size:1.4rem;margin-bottom:10px}
+.callout.c-violet .rt,.callout.c-gradient .rt{color:#f0edff}
+.callout .btns{margin-top:14px}
+.callout.noimg{grid-template-columns:1fr}
+.callout .cbox{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:22px;padding:22px;text-align:center}
+.callout .cbox img{max-height:130px;margin:0 auto}
+@media(max-width:760px){.callout{grid-template-columns:1fr}}
+.bar{margin-bottom:14px}.bar div{display:flex;justify-content:space-between;font-size:.84rem;color:var(--muted);margin-bottom:5px}
+.bar i{display:block;height:7px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i u{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--teal),var(--aqua),var(--violet));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.code{background:var(--deep);color:#b9f3ec;border-radius:var(--radius);padding:22px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.82rem;line-height:1.7;overflow-x:auto;white-space:pre}
+.video{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.empty{color:var(--muted);font-size:.9rem;padding:20px;border:1.5px dashed var(--line);border-radius:16px;text-align:center}
+
+/* galleries */
+.gal figure{position:relative;border-radius:16px;overflow:hidden;cursor:zoom-in;border:2px solid #fff;box-shadow:var(--shadow);background:#fff}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gal figure:hover img{transform:scale(1.05)}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;font-size:.78rem;color:#fff;background:linear-gradient(transparent,rgba(0,40,50,.78))}
+.gal.grid{display:grid;gap:12px;grid-template-columns:repeat(var(--c,3),1fr)}
+.gal.grid figure{aspect-ratio:4/3}
+.gal.masonry{column-count:var(--c,3);column-gap:12px}
+.gal.masonry figure{break-inside:avoid;margin-bottom:12px}
+.gal.masonry img{height:auto}
+.gal.strip{display:flex;gap:12px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x proximity}
+.gal.strip figure{flex:none;width:210px;height:150px;scroll-snap-align:start}
+.gal.slider{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;scrollbar-width:thin}
+.gal.slider figure{flex:0 0 min(80%,560px);aspect-ratio:4/3;scroll-snap-align:center}
+.cols2{--c:2}.cols3{--c:3}.cols4{--c:4}
+@media(max-width:700px){.gal.grid{--c:2}.gal.masonry{--c:2}}
+.slider-wrap{position:relative}
+.sl{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:42px;height:42px;border-radius:50%;border:0;background:rgba(6,48,59,.7);color:#fff;font-size:1.4rem;cursor:pointer}
+.sl.p{left:6px}.sl.n{right:6px}
+
+/* detail view */
+#detail{display:none;padding:50px 0 80px}
+.back{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--teal);margin-bottom:22px}
+#detail h1{font-size:clamp(1.8rem,4.4vw,2.7rem);margin-bottom:16px}
+#detail .nums{border-top:0;margin:0 0 24px;padding:0}
+#detail .nums span{font-size:.9rem}
+#detail .nums b{font-size:1.2rem}
+#detail .gal{margin:6px 0 28px}
+#detail .rt{font-size:1.02rem;color:#2b4954}
+
+footer{background:linear-gradient(160deg,#07505e,#0a7f8c 60%,#12a8ad);color:#e2fbf9;padding:80px 0 30px}
+footer h2,footer h3{color:#fff}
+.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:40px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.c-links{display:grid;gap:12px;margin-top:22px}
+.c-link{display:flex;align-items:center;gap:14px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);transition:.2s;word-break:break-word}
+.c-link:hover{background:rgba(255,255,255,.24)}
+.c-link small{display:block;color:#bfeeea;font-size:.72rem}
+.cv-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);border-radius:var(--radius);padding:28px;align-self:start}
+.copy{margin-top:50px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25);text-align:center;font-size:.8rem;color:#bfeeea}
+.copy a{opacity:.5}.copy a:hover{opacity:1}
+
+.lb{position:fixed;inset:0;background:rgba(2,28,34,.92);z-index:200;display:none;align-items:center;justify-content:center;padding:20px;flex-direction:column;gap:12px}
+.lb.open{display:flex}
+.lb img{max-height:80vh;max-width:96vw;border-radius:14px}
+.lb p{color:#e6fbf9;font-size:.9rem;text-align:center}
+.lb button{position:absolute;background:rgba(255,255,255,.15);color:#fff;border:0;width:44px;height:44px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.lb .x{top:16px;right:16px}.lb .p{left:12px;top:50%}.lb .n{right:12px;top:50%}
+
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+
+/* ===== v3: themes, light hero, section pages ===== */
+#neurons,#human{transition:opacity .8s}
+#human{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:0;background:linear-gradient(180deg,#efeafb,#f6f2fd 45%,#ebe8f8)}
+#human canvas{width:100%;height:100%;display:block}
+body[data-theme=human] #human{opacity:1}
+body[data-theme=human] #neurons{opacity:0}
+body[data-theme=human]{--teal:#7c6fd6;--aqua:#a99cf0;--line:#ddd7f5;--ocean:#4b3fb0}
+body[data-theme=human] header{background:rgba(240,236,252,.92)}
+body[data-theme=human] nav{background:#efeafb}
+body[data-theme=human] section.bg-alt{background:rgba(255,255,255,.5)}
+body[data-theme=human] section.bg-violet{background:rgba(255,255,255,.35)}
+body[data-theme=human] .card,body[data-theme=human] .tr{background:rgba(255,255,255,.88)}
+body[data-theme=human] .icon{background:linear-gradient(135deg,rgba(124,111,214,.2),rgba(169,156,240,.25))}
+body[data-theme=human] .t-item::before{border-color:#a99cf0}
+body[data-theme=human] .t-item:nth-child(even)::before{border-color:#7c6fd6}
+.hero #heroNeurons{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.hero .hero-grid{position:relative;z-index:1}
+.wave{z-index:1}
+.t-item.clk{cursor:pointer}
+.t-item.clk h4{transition:color .2s}.t-item.clk:hover h4{color:var(--teal)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}
+.note{color:var(--muted);font-size:.9rem;padding:18px;border:1.5px dashed var(--line);border-radius:16px;text-align:center;margin:6px 0 24px}
+#detail.spage{padding-top:30px}
+#detail.spage section{padding-top:26px}
+.teaser-btn{margin-top:30px}
+#detail .callout.c-violet .rt,#detail .callout.c-gradient .rt{color:#f0edff}
+#detail .card .rt,#detail .tr .rt,#detail .t-item .rt{font-size:.92rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<canvas id="neurons" aria-hidden="true"></canvas>
+<div id="human" aria-hidden="true"><canvas id="ribbons"></canvas></div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#home" class="brand">
+      <div class="logo" id="logo">IA</div>
+      <div><b id="brandName"></b><small id="brandSub"></small></div>
+    </a>
+    <nav id="nav"><ul id="navList"></ul></nav>
+    <a href="#contact" class="btn btn-teal nav-cta" id="navCta">Get in touch</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main"></main>
+<div id="detail"></div>
+<footer id="contact"></footer>
+
+<div class="lb" id="lb"><button class="x" aria-label="Close">×</button><button class="p" aria-label="Previous">‹</button><img id="lbImg" alt=""><p id="lbCap"></p><button class="n" aria-label="Next">›</button></div>
+
+<script id="fallback" type="application/json">{"version": 3, "site": {"title": "Dr. Ibrahem Abboud | Anesthesiology, Neuroscience & Humanitarian Leadership", "description": "Anesthesiology & ICU resident, neuroscience researcher and co-founder of Ma'ak Association for supporting cancer patients. Latakia, Syria.", "brand": "Dr. Ibrahem Abboud", "tagline": "Anesthesiology & ICU Resident · Neuroscience", "logo": "IA", "navCta": "Get in touch", "footer": "© 2026 Dr. Ibrahem Abboud · Latakia, Syria"}, "sections": [{"type": "hero", "id": "home", "visible": true, "badge": "Open to research collaborations & fellowships", "kicker": "Dr. Ibrahem Abboud · Anesthesiology & ICU Resident", "title": "Medicine begins with *empathy*.", "lead": "It is the most important quality I find in myself. It helps me feel for others, connect with them, break down barriers and build rapport, in the operating room, at the ICU bedside, in research and in the charity I co-founded.", "quote": "\"My sensitive nature comes from past personal experiences that make me care deeply about healing the suffering of others.\"", "buttons": [{"label": "Explore Ma'ak work →", "href": "#/s/maak", "style": "primary"}, {"label": "🔬 My research (ORCID)", "href": "https://orcid.org/0000-0001-7927-5020", "style": "ghost"}, {"label": "Download CV", "href": "cv/Ibrahem_Abboud_CV.pdf", "style": "ghost"}], "image": "images/profile.jpg", "location": "Latakia, Syria", "theme": "neuro"}, {"type": "stats", "id": "stats", "visible": true, "items": [{"kicker": "Clinical", "value": "900+", "label": "Surgeries assisted under anesthesia"}, {"kicker": "Research", "value": "5", "label": "Research projects & outputs"}, {"kicker": "Learning", "value": "10", "label": "Courses & trainings completed"}, {"kicker": "Humanitarian", "value": "10,000+", "label": "Beneficiaries reached through Ma'ak"}], "theme": "neuro"}, {"type": "section", "id": "about", "nav": "About", "visible": true, "bg": "plain", "eyebrow": "Research profile", "title": "Three pillars, one purpose", "subtitle": "Clinical practice, academic research and science communication, held together by a commitment to humanitarian action.", "blocks": [{"type": "text", "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints."}, {"type": "chips", "items": [{"text": "Neurocritical care", "style": ""}, {"text": "Neuropharmacology", "style": ""}, {"text": "Blood-brain barrier", "style": ""}, {"text": "Computational neuroscience", "style": "v"}, {"text": "Fusion proteins", "style": "v"}, {"text": "EEG monitoring", "style": "v"}, {"text": "Neurodegeneration", "style": ""}, {"text": "Deep brain stimulation", "style": ""}]}, {"type": "cards", "columns": "2", "variant": "card", "items": [{"icon": "🎯", "title": "Mission", "text": "To use medical science for patients through new research, especially in neuroscience, neurodegenerative disease and deep brain stimulation, and to serve the sick and the vulnerable."}, {"icon": "💙", "title": "Core values", "text": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity"}]}], "theme": "neuro"}, {"type": "section", "id": "clinical", "nav": "Clinical", "visible": true, "bg": "alt", "eyebrow": "Clinical experience", "title": "Anesthesiology & Intensive Care", "subtitle": "Resident at Latakia University Hospital (formerly Tishreen University Hospital) since March 2023.", "blocks": [{"type": "timeline", "items": [{"date": "2023", "title": "Residency begins", "text": "Perioperative care for diverse surgical cases, with a focus on neuropharmacology and preoperative optimization for patients with neurological or psychiatric conditions."}, {"date": "Ongoing", "title": "Neuro-ICU & surgical ICU", "text": "Daily neurological assessment of neurocritical patients (stroke, TBI), managing delirium and sedation-related altered consciousness; supervising first-year residents and protocol adherence."}, {"date": "Ongoing", "title": "Emergency on-call", "text": "Multiple-trauma cases with neurological and vital assessment in the surgical emergency department."}, {"date": "Hospital initiatives", "title": "Protocols & forms", "text": "Contributed to the pre-operative preparation form and hospital-specific protocols for surgical preparation."}], "pages": true}, {"type": "cards", "columns": "3", "variant": "card", "items": [{"icon": "🩺", "title": "Procedures & volume", "text": "- 900+ surgeries assisted (general, spinal, sedation)\n- 11 surgeries for critical neurological patients\n- 30+ central venous catheters\n- 70+ anesthetic lumbar punctures, plus diagnostic and therapeutic punctures", "images": [], "layout": "grid", "cols": "3"}, {"icon": "🎓", "title": "Teaching", "text": "Clinical anesthesia lessons for 4th-year medical students: drug effects, resuscitation, airway management and clinical cases; lectures to colleagues on advanced ICU topics.", "images": [], "layout": "grid", "cols": "3"}, {"icon": "🧠", "title": "Looking ahead", "text": "Advanced neuromonitoring such as EEG during surgery and in the ICU is still missing locally. I aim to turn my theoretical training in it into practice.", "images": [], "layout": "grid", "cols": "3"}], "pages": true}, {"type": "gallery", "layout": "strip", "columns": "3", "emptyText": "", "images": []}], "theme": "network"}, {"type": "section", "id": "research", "nav": "Research", "visible": true, "bg": "plain", "eyebrow": "Research", "title": "Neuroscience & molecular biology", "subtitle": "Projects, interests and outputs.", "blocks": [{"type": "callout", "style": "plain", "title": "🔬 My research profile", "text": "All my publications and research activity in one place.", "image": "", "buttons": [{"label": "ORCID: 0000-0001-7927-5020 ↗", "href": "https://orcid.org/0000-0001-7927-5020", "style": "teal"}, {"label": "LinkedIn ↗", "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb", "style": "outline"}]}, {"type": "cards", "columns": "3", "variant": "card", "pages": true, "items": [{"tag": "Review · 2026", "title": "IgG fusion proteins for neurological disease", "text": "Narrative review on IgG fusion proteins as a blood-brain barrier-crossing platform for Alzheimer's and Parkinson's, with prospects for stroke and TBI. Focus on CD98hc, insulin and transferrin receptors. Presented orally during the ICGEB/AEC course.", "chipStyle": "v", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}, {"tag": "In silico · 2026", "title": "Novel protein design for acute stroke", "text": "Collaborative design of a novel protein for acute stroke, tested in silico with computational analysis of its protein folding.", "chipStyle": "v", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}, {"tag": "Multi-center", "title": "Global Neurotrauma Outcomes Study: Spine", "text": "Leader of the data collection team at Tishreen University Hospital for the NIHR Global Health Research Group on Neurotrauma.", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}, {"tag": "Oncology", "title": "Pediatric oncology records", "text": "Organized and standardized the medical records of ~200 pediatric oncology patients at the Cancer Research Center to support future retrospective studies. The workflow was sustained later through Ma'ak.", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}, {"tag": "Publication · 2023", "title": "Breast cancer awareness on the Syrian coast", "text": "Cross-sectional study published in Annals of Medicine & Surgery.", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}, {"tag": "Next", "title": "Neuromatch-based research project", "text": "Building a computational neuroscience research project following the Neuromatch Academy course.", "chipStyle": "v", "images": [], "layout": "grid", "cols": "3", "links": [], "body": ""}]}, {"type": "heading", "text": "Publications & links to my work"}, {"type": "cards", "columns": "1", "variant": "row", "pages": true, "filters": [], "items": [{"id": "pub-breast-cancer-awareness", "date": "2023", "title": "Breast cancer awareness among women in the Syrian coast: a cross-sectional study", "text": "Annals of Medicine & Surgery", "cats": "", "images": [], "links": [], "body": "", "layout": "grid", "cols": "3"}, {"id": "pub-global-spine", "date": "Ongoing", "title": "Global Neurotrauma Outcomes Study: Spine", "text": "Leader of the data collection team at Tishreen University Hospital, with the NIHR Global Health Research Group on Neurotrauma.", "cats": "", "images": [], "links": [], "body": "", "layout": "grid", "cols": "3"}]}, {"type": "heading", "text": "Recognition & outputs"}, {"type": "cards", "columns": "3", "variant": "card", "items": [{"title": "📄 Publication", "text": "Annals of Medicine & Surgery, 2023."}, {"title": "🏅 Certificate of Appreciation", "text": "18th Scientific Conference, Faculty of Medicine, Latakia University, for research and scientific contributions."}, {"title": "🎤 Presentations", "text": "Oral presentation of the fusion protein review; participant at the 2nd Molecular Pathology Conference in Syria."}]}, {"type": "gallery", "layout": "strip", "columns": "3", "emptyText": "", "images": []}], "theme": "network"}, {"type": "section", "id": "maak", "nav": "Ma'ak", "visible": true, "bg": "violet", "eyebrow": "Humanitarian leadership", "title": "Ma'ak Association for Supporting Cancer Patients", "subtitle": "From a student volunteer initiative in 2019 to a licensed NGO supporting cancer patients, orphans and disaster-affected families.", "blocks": [{"type": "callout", "style": "violet", "title": "Co-founder & executive leader", "text": "After our volunteer team \"We Care\" had to stop, I co-founded Ma'ak to keep children's cancer care alive. I handled the legal process across several governorates until we received our license (Ministry of Social Affairs and Labor, No. 2789, 22 Nov 2022).\n\nI built the core departments from scratch (Medical, HR, Media, Finance), authored the annual strategic plans, and represented the association in health-sector coordination meetings with the WHO, while staying on the ground in psychosocial sessions with children.", "image": "images/maak-logo.png", "buttons": [{"label": "Ma'ak on Facebook ↗", "href": "https://www.facebook.com/share/1BnfCkTg3w/", "style": "primary"}], "teaser": true}, {"type": "heading", "text": "Impact at a glance", "teaser": true}, {"type": "stats", "columns": "4", "items": [{"kicker": "", "value": "10,000+", "label": "Beneficiaries across all sectors"}, {"kicker": "", "value": "350+", "label": "Beneficiaries of the Medical Program"}, {"kicker": "", "value": "1,800", "label": "Chemotherapy doses provided"}, {"kicker": "", "value": "220", "label": "Diagnostic & follow-up tests"}, {"kicker": "", "value": "1,000+", "label": "Psychological support sessions"}, {"kicker": "", "value": "250+", "label": "Educational sessions"}, {"kicker": "", "value": "390", "label": "Volunteers in the structure"}, {"kicker": "", "value": "2019", "label": "Started as a student initiative"}], "teaser": true}, {"type": "heading", "text": "My roles over time", "teaser": false}, {"type": "timeline", "items": [{"id": "we-care-2019", "date": "2019", "title": "\"We Care\" volunteer team", "text": "Started with fellow 4th-year medical students, covering the needs of children in the oncology building at Latakia University Hospital (1,000+ doses annually).", "body": "The beginning of the story: a volunteer team of medical students who covered the needs of children with cancer in the oncology building at Latakia University Hospital, providing more than 1,000 doses a year.\n\nWhen the team had to stop, I and fellow founders decided that children's cancer care must not stop, and that became Ma'ak.", "images": [], "layout": "grid", "cols": "3", "links": [], "facts": []}, {"id": "chairman-of-the-board", "date": "22 Nov 2022 – 20 Mar 2024", "title": "Chairman of the Board", "text": "Led the legal registration across governorates and the official launch of activities in December 2022.", "body": "- Handled the complex legal process across several governorates until the association received its license from the Ministry of Social Affairs and Labor (No. 2789, 22 Nov 2022).\n- Officially launched the activities in December 2022.\n- Set the first structure of the association and its core departments.", "images": [], "layout": "grid", "cols": "3", "links": [], "facts": []}, {"id": "executive-director-medical-program", "date": "20 Mar 2024 – 13 Mar 2025", "title": "Executive Director & Head of the Medical Program", "text": "Built the medical program structure, managed medical files and treatment services, oversaw ~20 department heads, and developed the 2024 and 2025 annual strategic plans.", "body": "- Established the administrative structure and work plan of the Medical Program.\n- Managed medical files and diagnostic and treatment services.\n- Developed the annual strategic plans for 2024 and 2025.\n- Set up the administrative structure of all departments (Medical, HR, Media, Finance), and designed work procedures, policies and implementation mechanisms.\n- Represented the association in health-sector coordination meetings with the World Health Organization.\n- Coordinated partnerships and collaborations with partners and donors.\n\nI worked with more than 250 volunteers at different management levels and supervised about 20 department heads, while staying present on the ground with the volunteers, and setting aside time to be with the children in psychological support sessions.", "images": [], "layout": "grid", "cols": "3", "links": [], "facts": []}, {"id": "board-advisor-strategic-planning", "date": "13 Mar 2025 – 23 Apr 2026", "title": "Board Advisor & Strategic Planning Director", "text": "Authored the main developmental plan (60 worksheets), designed policies and procedures, and coordinated partners and donors.", "body": "- Authored the association's main developmental plan, which consisted of 60 worksheets.\n- Designed policies and procedures and work mechanisms.\n- Coordinated partners and donors, and supported project design.", "images": [], "layout": "grid", "cols": "3", "links": [], "facts": []}, {"id": "board-treasurer-project-manager", "date": "23 Apr 2026 – Present", "title": "Board Treasurer & Project Manager", "text": "Managing finances and project delivery across health, psychosocial, educational and relief sectors.", "body": "Managing the association's finances and the delivery of projects across the health, psychosocial support, educational and relief sectors, with a focus on documentation and transparency.", "images": [], "layout": "grid", "cols": "3", "links": [], "facts": []}], "teaser": false, "pages": true}, {"type": "heading", "text": "Projects I led", "teaser": false}, {"type": "cards", "columns": "3", "variant": "card", "pages": true, "filters": [{"key": "medical", "label": "Medical"}, {"key": "psy", "label": "Psychosocial"}, {"key": "edu", "label": "Education"}, {"key": "relief", "label": "Relief"}, {"key": "aware", "label": "Awareness"}], "items": [{"id": "support-cancer-patients-orphans", "title": "Support for Cancer Patients & Orphans", "cats": "medical, relief, psy", "date": "Feb–Apr 2026", "tag": "$10,000 · Rahma Worldwide & Syrian American Council", "chipStyle": "v", "text": "Medical treatment and diagnostics, psychological support events, and orphan support (education grants, food baskets, holiday clothing).", "facts": [{"v": "43", "l": "patients"}, {"v": "133", "l": "medical services"}, {"v": "144", "l": "children at events"}, {"v": "15", "l": "wigs"}, {"v": "18", "l": "education grants"}, {"v": "60", "l": "orphan families"}], "body": "Funded with $10,000 by Rahma Worldwide and the Syrian American Council, and implemented from February to April 2026 across three sectors.\n\n**1. Medical treatment and diagnostics**\n43 children and adult patients benefited, with a total of 133 medical services for cancer treatment.\n\n**2. Psychological support**\n- Six events for children with cancer and orphans, reaching 144 children.\n- Adult cancer patients were visited and greeted at the hospital during holiday treatment periods.\n- 15 wigs were provided for female patients.\n\n**3. Orphan support**\n- Education: cash grants for 18 children to contribute to tuition fees and stationery.\n- Relief: food baskets and meals for 60 orphan families.\n- Clothing: holiday clothes for 38 children.", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "dr-hala-saeed-project", "title": "Dr. Hala Saeed's Charitable Project", "cats": "relief", "date": "Feb 2023", "tag": "Latakia Governorate · Syria Trust · Souria Btjmana", "chipStyle": "v", "text": "Launched on 8 Feb 2023 after the earthquake, in memory of the doctors who lost their lives. Food, medicine, shelter and relief supplies, while still supporting cancer patients.", "facts": [{"v": "~4,000", "l": "beneficiaries"}, {"v": "475", "l": "food baskets"}, {"v": "1,305", "l": "infant formula"}, {"v": "1,257", "l": "clothing"}], "body": "", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "supporting-empowering-children", "title": "Supporting & Empowering Children with Cancer", "cats": "psy, edu", "date": "UNHCR · Syria Trust for Development", "text": "Psychosocial and recreational support, educational support, and awareness sessions for the families of children with cancer.", "facts": [], "body": "", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "psychological-support-room", "title": "Psychological Support Room Rehabilitation", "cats": "psy", "date": "Violet Organization · ActionAid", "tag": "$1,000", "chipStyle": "v", "text": "Turned a gloomy hospital room into a safe, colorful activity space for children with cancer with a very small budget.", "facts": [], "body": "An initiative supported by Violet Organization and ActionAid to rehabilitate the children's cancer activity room at Latakia University Hospital.\n\nOur team converted a gloomy room into a safe and colorful space for children with cancer with funding of only $1,000. Add the before and after photos here.", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "educational-sessions", "title": "Educational Sessions Program", "cats": "edu", "date": "Ongoing", "text": "Closing learning gaps caused by long treatment, at the headquarters, in hospital or at home. Children who completed middle and high school certificates in 2024 were honored.", "facts": [{"v": "250+", "l": "sessions"}, {"v": "43", "l": "children (5-15 yrs)"}], "body": "**Objectives**\n- Compensating for learning loss and closing the educational gaps caused by the exhausting treatment periods.\n- Stimulating the cognitive abilities of children who have completely dropped out of school and preparing them to return to education after recovery.\n- Enhancing life skills for children.\n\nSessions are delivered at the association's headquarters, at Latakia University Hospital, or at the child's home. The total exceeded 250 sessions, in addition to support for several adolescent patients in middle school.", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "medical-program", "title": "Medical Program", "cats": "medical", "date": "Dec 2022 – 2026", "text": "Free chemotherapy and diagnostics (PET, MRI, CT, tumor markers, histopathology with IHC, bone marrow and genetic testing) for pediatric and adult cancer patients.", "facts": [{"v": "350+", "l": "beneficiaries"}, {"v": "1,800", "l": "chemo doses"}, {"v": "220", "l": "tests"}], "body": "", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "childhood-cancer-awareness", "title": "Childhood Cancer Awareness Campaign", "cats": "aware", "date": "Sept 2024", "text": "Global Childhood Cancer Awareness Month campaign covering eight schools and several children's activity centers, supported by a media campaign.", "facts": [{"v": "8", "l": "schools"}], "body": "", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "stronger-than-cancer", "title": "\"You Are Stronger Than Cancer\" Campaign", "cats": "psy, aware", "date": "Ongoing", "text": "Launched at the Cancer Survivor Ceremony to highlight survivor stories and give hope and determination to current patients.", "facts": [], "body": "", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "coastal-disaster-relief", "title": "Coastal Disaster Relief", "cats": "relief", "date": "2024 – 2025", "text": "Relief aid for victims of multiple disasters in the Syrian coastal region, including necessities for the elderly and children.", "facts": [{"v": "415", "l": "food baskets"}, {"v": "650", "l": "hygiene kits"}, {"v": "200", "l": "families clothed"}], "body": "Relief aid was secured for people in need and for victims of multiple disasters in the Syrian coastal region in 2024 and 2025: 415 food baskets, 650 hygiene kits, and clothing for 200 families, as well as necessities for the elderly and children, including milk and diapers.", "images": [], "layout": "grid", "cols": "3", "links": []}, {"id": "celebrations-events", "title": "Celebrations & Recreational Events", "cats": "psy", "date": "2023 – 2026", "text": "Christmas, Eid al-Fitr, Eid al-Adha and World Cancer Day events for children with cancer and orphans, with partner organizations, plus yoga and sports activities.", "facts": [{"v": "9", "l": "events in 2025-26"}], "body": "Events were held on different occasions: Christmas, Eid al-Fitr, Eid al-Adha, World Cancer Day and other cultural events, for children with cancer and orphans.\n\nThe association collaborated with civil society organizations such as the Al-Ikhaa Family Association, Mosaic Association and the Public Children's Library.", "images": [], "layout": "grid", "cols": "3", "links": []}], "teaser": false}, {"type": "cards", "columns": "1", "variant": "card", "items": [{"title": "Community health activities", "text": "Regular blood donation campaigns (about 3 per year), medical points at public events, pharmaceutical support to medical points during the earthquake response, and infection-prevention awareness with the Syrian Arab Red Crescent.", "id": "community-health", "body": "- Regular blood donation campaigns (approximately 3 donation participations annually).\n- Medical points at several events, including the \"Mon Christmas\" event.\n- Pharmaceutical support for some medical points during the earthquake response.\n- Charity exhibitions, with proceeds supporting the association's children.\n- Awareness activities on personal hygiene and infection prevention, in cooperation with the Syrian Arab Red Crescent.", "images": [], "links": [], "layout": "grid", "cols": "3"}, {"title": "Management & humanitarian training (UNDP CEP · WHO · UNICEF · GOPA-DERD)", "text": "Managing civil society organizations, financial and project management, Psychological First Aid, psychosocial support, parental care, life skills, initiative and disaster management.", "id": "management-training", "body": "", "images": [], "links": [], "layout": "grid", "cols": "3"}], "teaser": false, "pages": true}, {"type": "heading", "text": "Photos", "teaser": false}, {"type": "gallery", "layout": "strip", "columns": "3", "emptyText": "", "images": [], "teaser": false}], "theme": "human", "page": true, "teaserText": "Roles by date, every project with photos and numbers, and the story behind each one: all on the full Ma'ak page.", "teaserButton": "Open the full Ma'ak page →"}, {"type": "section", "id": "skills", "nav": "Skills", "visible": true, "bg": "alt", "eyebrow": "Technical & laboratory", "title": "Skills", "subtitle": "From wet-lab protein work to sequence analysis and neural modeling.", "blocks": [{"type": "cards", "columns": "3", "variant": "card", "items": [{"title": "🧬 Molecular biology", "chips": "Recombinant plasmid insertion (E. coli), Selective agar culture, Colony PCR, Gel electrophoresis, Cloning"}, {"title": "🔬 Cell culture & analysis", "chips": "Aseptic mammalian culture, Cell counting, Transient transfection (GFP / mCherry / GH), Fluorescence microscopy, Plate reader, Flow cytometry"}, {"title": "🧪 Protein analysis", "chips": "Cell lysis, FPLC (ÄKTA), Affinity purification, Bradford, SDS-PAGE, Western blot, Sandwich ELISA, CBA"}, {"title": "💻 Bioinformatics", "chipStyle": "v", "chips": "NCBI · EBI · UniProt · PubMed, Linux & CLI, BLAST, Clustal Omega · MAFFT · MUSCLE · T-Coffee · COBALT, Jalview · WebLogo, Phylogenetics, VCF · HGVS · Ensembl VEP"}, {"title": "🧠 Neuroscience & modeling", "chipStyle": "v", "chips": "Neurophysiology & neuroanatomy, Neuroplasticity & neurocircuitry, fMRI & EEG principles, Python, GLMs · Dynamical systems · Deep learning · RL"}, {"title": "🗣️ Communication", "chips": "Clinical teaching, Scientific presentation, Patient communication, Debate training, Dialogue facilitation"}]}, {"type": "heading", "text": "Languages"}, {"type": "bars", "items": [{"label": "Arabic", "note": "Native", "value": "100"}, {"label": "English", "note": "C1", "value": "85"}, {"label": "German", "note": "A2", "value": "35"}]}], "theme": "network"}, {"type": "section", "id": "training", "nav": "Training", "visible": true, "bg": "plain", "eyebrow": "Professional development", "title": "Courses & training", "subtitle": "Online and on-site programs across neuroscience, critical care, bioinformatics, leadership and humanitarian work. Open any course to see the certificate and photos.", "blocks": [{"type": "cards", "columns": "1", "variant": "row", "filters": [{"key": "neuro", "label": "Neuroscience"}, {"key": "bio", "label": "Biotech & bioinformatics"}, {"key": "clin", "label": "Clinical & critical care"}, {"key": "lead", "label": "Leadership & management"}, {"key": "hum", "label": "Humanitarian & psychosocial"}, {"key": "med", "label": "Other medical"}], "items": [{"date": "Sep 2026", "cats": "bio", "title": "Fusion Protein Biotechnology: Design, Application and Innovation", "text": "Atomic Energy Commission of Syria & ICGEB · Damascus · 7.5 h theory + 20 h practical. Cloning, mammalian cell culture, FPLC purification, Western blot, ELISA.", "id": "tr-fusion-protein-biotechnology-design-appl", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Jul–Sep 2026", "cats": "bio", "title": "Introduction to Bioinformatics (IBT2026)", "text": "African Bioinformatics Institute & AfriGen-D · 72-hour online program: databases, Linux, alignment, phylogenetics, genomics.", "id": "tr-introduction-to-bioinformatics-ibt2026", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Jul 2026", "cats": "neuro", "title": "Computational Neuroscience", "text": "Neuromatch Academy · Model fitting, GLMs, dimensionality reduction, deep learning, dynamical systems, Bayesian decisions, reinforcement learning, network causality.", "id": "tr-computational-neuroscience", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Jun 2026", "cats": "neuro", "title": "Digital Brain Twins in Clinical Research", "text": "Charité · Online", "id": "tr-digital-brain-twins-in-clinical-research", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Nov 2025", "cats": "clin", "title": "Brain Stroke and Neuro ICU", "text": "SAMS Institute · On-site · ASPECTS, mRS, NIHSS, intensive care for stroke patients.", "id": "tr-brain-stroke-and-neuro-icu", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Aug 2025", "cats": "clin", "title": "Critical Care Course (24 hours)", "text": "On-site · ICU liberation, pain and agitation, delirium, sedation, sleep promotion, mechanical ventilation, sepsis.", "id": "tr-critical-care-course-24-hours", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Jul 2024", "cats": "neuro, hum", "title": "Psychological First Aid", "text": "Johns Hopkins University · Online", "id": "tr-psychological-first-aid", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Dec 2022", "cats": "neuro", "title": "Fundamental Neuroscience for Neuroimaging", "text": "Johns Hopkins University · Online", "id": "tr-fundamental-neuroscience-for-neuroimagin", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Feb 2021", "cats": "neuro", "title": "Medical Neuroscience", "text": "Duke University · Online", "id": "tr-medical-neuroscience", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"date": "Dec 2020", "cats": "neuro, hum", "title": "Childhood Adversity: Impact of Maltreatment on Mental Health", "text": "University College London · Online", "id": "tr-childhood-adversity-impact-of-maltreatme", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"id": "tr-parliamentary-debate-trainers-training", "date": "2024", "cats": "lead", "title": "Parliamentary debate trainers' training", "text": "Training that prepared me to become a debate trainer and then a debater.", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"id": "tr-dialogue-facilitation-training", "date": "2024", "cats": "lead", "title": "Dialogue facilitation training", "text": "Training in designing and facilitating dialogue sessions, which led to my role as a dialogue facilitator.", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"id": "tr-management-project-training-for-civil-so", "date": "", "cats": "lead", "title": "Management & project training for civil society", "text": "Managing civil society organizations, financial and project management, initiative and disaster management (UNDP CEP, WHO, UNICEF and GOPA-DERD programs).", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}, {"id": "tr-psychosocial-support-parental-care-life-", "date": "", "cats": "hum", "title": "Psychosocial support, parental care & life skills", "text": "Trainings for working with children and families in psychosocial support, parental care and life skills.", "images": [], "links": [], "layout": "grid", "cols": "3", "body": ""}], "pages": true}, {"type": "heading", "text": "Education"}, {"type": "cards", "columns": "1", "variant": "card", "items": [{"date": "2015 – 2022 · Latakia", "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)", "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years."}]}, {"type": "heading", "text": "Reading & self-study"}, {"type": "text", "text": "Neuroscience and neural modeling books, and further online and on-site courses, will be listed here."}], "theme": "network"}, {"type": "section", "id": "teaching", "nav": "Teaching", "visible": true, "bg": "alt", "eyebrow": "Teaching, outreach & leadership", "title": "Sharing knowledge", "subtitle": "Teaching, science communication, debate, dialogue and international engagement.", "blocks": [{"type": "cards", "columns": "3", "variant": "card", "pages": true, "items": [{"icon": "🌐", "title": "Neuromatch Ambassador", "text": "Communications & Outreach, since Sept 2026. Representing the Academy to prospective students and giving talks to universities and community groups.", "id": "neuromatch-ambassador", "body": "Representing Neuromatch Academy to prospective students by answering inquiries about the programs and sharing the student experience.\n\nThe role also involves delivering virtual or in-person talks to universities and community groups to explain the Academy's offerings. It reflects my drive to not only learn neuroscience but also to help spread this knowledge and make it accessible to a wider community.", "links": [{"label": "Neuromatch ambassadors ↗", "url": "https://neuromatch.io/ambassadors/"}], "images": [], "layout": "grid", "cols": "3"}, {"icon": "🌊", "title": "Mediterranean Student Summit 5", "text": "Speaker & student representative, Urbino, Italy (Sept 2026). Presented on intercultural dialogue on campus and now coordinates the implementation of the summit recommendations at Latakia University.", "id": "mediterranean-student-summit", "body": "Represented Latakia University and Syria by delivering a presentation on intercultural dialogue on campus, in Urbino, Italy (22–24 Sept 2026).\n\nI contributed to drafting the initial summit recommendations and participated in follow-up online meetings to finalize them. I am now assigned to coordinate with the university administration to implement these recommendations and to organize future intercultural dialogue activities on campus.", "links": [], "images": [], "layout": "grid", "cols": "3"}, {"icon": "🎙️", "title": "Parliamentary debate trainer", "text": "2024. About 40 training hours for two cohorts on critical thinking, logic and structured argumentation, including the Golgi–Cajal debate as a lesson from neuroscience history.", "id": "debate-trainer", "body": "About 40 training hours delivered to two cohorts (25 trainees), from May to November 2024, focusing on critical thinking, logical reasoning and structured argumentation.\n\nI taught the trainees not only debate techniques, but also how this kind of critical thinking applies to real life, especially in science, as in the Golgi–Cajal debate, which laid the foundations of modern neuroscience.", "links": [], "images": [], "layout": "grid", "cols": "3"}, {"icon": "🤝", "title": "Dialogue facilitator", "text": "National Team for Facilitating and Managing Dialogue Sessions (2024). Designed and facilitated 6 sessions; now working to reactivate student dialogue at Latakia University.", "id": "dialogue-facilitator", "body": "Member of the National Team for Facilitating and Managing Dialogue Sessions (March–December 2024). I designed outlines and facilitated dialogue sessions on student and community issues, and documented others for the program.\n\nI am now coordinating with former team members to reactivate student dialogue sessions at Latakia University in the post-war context.", "links": [], "images": [], "layout": "grid", "cols": "3"}, {"icon": "👨‍🏫", "title": "Medical education", "text": "Lessons for 4th-year students on pharmacology, resuscitation, airway management and clinical cases.", "id": "tc-medical-education", "body": "", "links": [], "images": [], "layout": "grid", "cols": "3"}, {"icon": "📣", "title": "Science communication", "text": "Sharing medical knowledge through Osmosis and neuroscience through the Neuromatch ambassador role.", "id": "tc-science-communication", "body": "", "links": [], "images": [], "layout": "grid", "cols": "3"}]}, {"type": "gallery", "layout": "strip", "columns": "3", "emptyText": "", "images": []}], "theme": "network"}, {"type": "section", "id": "gallery", "nav": "Gallery", "visible": true, "bg": "plain", "eyebrow": "Moments", "title": "Gallery", "subtitle": "Documentation photos, organized by area of work. Open an album to see all its photos.", "blocks": [{"type": "cards", "columns": "3", "variant": "card", "pages": true, "filters": [{"key": "clinical", "label": "Clinical"}, {"key": "teaching", "label": "Teaching"}, {"key": "maak", "label": "Ma'ak"}, {"key": "training", "label": "Trainings & research"}, {"key": "civic", "label": "Debate, dialogue & summits"}], "items": [{"id": "anesthesia-icu", "title": "Anesthesia & ICU", "cats": "clinical", "text": "Daily work in the operating room and the intensive care unit.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "neurosurgery", "title": "Neurosurgical operations", "cats": "clinical", "text": "Taking part in operations for patients with neurological disease.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "teaching-students", "title": "Teaching anesthesia students", "cats": "teaching", "text": "Clinical lessons and lectures at the anesthesia department.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "maak-activities", "title": "Ma'ak: activities with children", "cats": "maak", "text": "Psychosocial support sessions and activities with children with cancer.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "maak-room", "title": "Ma'ak: rehabilitating the support room", "cats": "maak", "text": "The room before and after rehabilitation.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "maak-events", "title": "Ma'ak: events & campaigns", "cats": "maak", "text": "Celebrations, awareness campaigns and community activities.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "maak-team", "title": "Ma'ak: team & volunteers", "cats": "maak", "text": "The people behind the association.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "damascus-course", "title": "Fusion protein course, Damascus", "cats": "training", "text": "Lab work, techniques and the team that designed a protein.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "conferences", "title": "Conferences & presentations", "cats": "training", "text": "Scientific conferences and oral presentations.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "summit-urbino", "title": "Mediterranean Student Summit, Urbino", "cats": "civic", "text": "Representing Latakia University and Syria.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "debate-training", "title": "Debate training", "cats": "civic", "text": "Training sessions and friendly debates.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}, {"id": "dialogue-sessions", "title": "Dialogue facilitation sessions", "cats": "civic", "text": "Interactive dialogue sessions and trainings.", "images": [], "layout": "masonry", "cols": "3", "links": [], "facts": [], "body": ""}]}], "theme": "neuro"}, {"type": "section", "id": "future", "nav": "Plans", "visible": true, "bg": "alt", "eyebrow": "What's next", "title": "Plans & direction", "subtitle": "", "blocks": [{"type": "cards", "columns": "3", "variant": "card", "items": [{"icon": "🔭", "title": "Neuroscience research", "text": "Move to larger research labs to take my goals to the next level, building toward PhD research in cognitive neuroscience."}, {"icon": "⚡", "title": "Applied neuromonitoring", "text": "Bring EEG-based monitoring into the operating room and the ICU."}, {"icon": "🌱", "title": "Scaling impact", "text": "Keep expanding Ma'ak's model to other hospitals and governorates, and continue spreading medical and neuroscience knowledge."}]}, {"type": "callout", "style": "plain", "title": "My approach", "text": "What matters is not only the quantity of what I achieve but what I manage to accomplish despite difficulties. Whether resources are scarce or plentiful, I adapt to reality and invest everything available to multiply the result. In Ma'ak's first three years we worked with very limited funding and still reached thousands.", "image": "", "buttons": []}], "theme": "neuro"}, {"type": "contact", "id": "contact", "visible": true, "title": "Let's connect", "text": "Open to collaborations in neuroscience research, computational and biological data science, fellowships, and humanitarian health initiatives.", "links": [{"icon": "✉️", "label": "Personal email", "value": "ibrahemabboud97th@gmail.com", "href": "mailto:ibrahemabboud97th@gmail.com"}, {"icon": "🎓", "label": "Academic email", "value": "ibrahem.a.abboud@latakia-univ.edu.sy", "href": "mailto:ibrahem.a.abboud@latakia-univ.edu.sy"}, {"icon": "📞", "label": "Phone / WhatsApp", "value": "+963 997 891 260", "href": "tel:+963997891260"}, {"icon": "💼", "label": "LinkedIn", "value": "ibrahem-abboud", "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb"}, {"icon": "📘", "label": "Facebook", "value": "Ibrahem Adnan Abboud", "href": "https://www.facebook.com/ibrahem.adnan.abboud?mibextid=ZbWKwL"}, {"icon": "🆔", "label": "ORCID", "value": "0000-0001-7927-5020", "href": "https://orcid.org/0000-0001-7927-5020"}], "cvTitle": "Curriculum Vitae", "cvText": "The up-to-date CV in PDF format, for fellowships and applications.", "cvLabel": "Download CV (PDF)", "cvHref": "cv/Ibrahem_Abboud_CV.pdf"}]}</script>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>{u=String(u||'').trim();return /^(javascript|data|vbscript):/i.test(u)?'#':u};
+const num=(v,d)=>{const n=parseInt(v,10);return n>0?n:d};
+const list=a=>Array.isArray(a)?a:[];
+const csv=s=>String(s||'').split(',').map(x=>x.trim()).filter(Boolean);
+
+/* rich text: blank line = paragraph, "- " bullets, **bold**, *italic*, [text](url) */
+function rt(s){
+  s=String(s==null?'':s).trim();if(!s)return '';
+  const inl=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/(^|[^*])\*(?!\s)([^*]+?)\*(?!\*)/g,'$1<i>$2</i>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,(m,a,b)=>{b=safeUrl(b.replace(/&amp;/g,'&'));return `<a href="${esc(b)}"${/^https?:/i.test(b)?' target="_blank" rel="noopener"':''}>${a}</a>`});
+  return '<div class="rt">'+s.split(/\n{2,}/).map(p=>{
+    const ls=p.split('\n');
+    if(ls.every(l=>/^\s*[-•]\s+/.test(l)))return '<ul>'+ls.map(l=>'<li>'+inl(l.replace(/^\s*[-•]\s+/,''))+'</li>').join('')+'</ul>';
+    return '<p>'+ls.map(inl).join('<br>')+'</p>';
+  }).join('')+'</div>';
+}
+function btn(b,extra){
+  const href=safeUrl(b.href||'#'),ext=/^https?:/i.test(href),dl=/\.pdf$/i.test(href)&&!ext;
+  return `<a class="btn btn-${esc(b.style||'teal')}" href="${esc(href)}"${ext?' target="_blank" rel="noopener"':''}${dl?' download':''}>${esc(b.label)}</a>`;
+}
+const btnRow=a=>list(a).length?`<div class="btns">${list(a).map(btn).join('')}</div>`:'';
+
+/* ---------- state ---------- */
+let D=null,ITEMS={},GAL=[],PAGES={};
+
+/* ---------- galleries ---------- */
+function gallery(images,layout,cols){
+  images=list(images).filter(x=>x&&x.src);if(!images.length)return '';
+  const gid=GAL.push(images)-1;
+  const figs=images.map((p,i)=>`<figure data-g="${gid}" data-i="${i}"><img loading="lazy" src="${esc(safeUrl(p.src))}" alt="${esc(p.caption||'')}" onerror="this.closest('figure').remove()">${p.caption?`<figcaption>${esc(p.caption)}</figcaption>`:''}</figure>`).join('');
+  layout=['grid','masonry','strip','slider'].includes(layout)?layout:'grid';
+  if(layout==='slider')return `<div class="slider-wrap"><button class="sl p" data-sl="-1" aria-label="Previous">‹</button><div class="gal slider">${figs}</div><button class="sl n" data-sl="1" aria-label="Next">›</button></div>`;
+  return `<div class="gal ${layout} cols${num(cols,3)}">${figs}</div>`;
+}
+
+/* ---------- blocks ---------- */
+function facts(a){a=list(a).filter(f=>f&&(f.v||f.l));return a.length?`<div class="nums">${a.map(f=>`<span><b>${esc(f.v)}</b> ${esc(f.l)}</span>`).join('')}</div>`:''}
+function hasPage(it,b){return !!(b.pages||(it.body&&String(it.body).trim())||list(it.images).some(x=>x&&x.src)||list(it.links).some(x=>x&&x.url))}
+function card(it,b,sec,bi,ii){
+  const key=it.id||`${sec.id||'s'}-${bi}-${ii}`;ITEMS[key]={it,sec,b};
+  const open=hasPage(it,b),cats=csv(it.cats).map(x=>x.toLowerCase()).join(' ');
+  if(b.variant==='row'){
+    return `<div class="tr${open?' clk':''}" data-c="${esc(cats)}"${open?` data-open="${esc(key)}"`:''}><div class="yr">${esc(it.date)}</div><div><b>${esc(it.title)}</b>${rt(it.text)}</div></div>`;
+  }
+  const imgs=list(it.images).filter(x=>x&&x.src),cover=it.image||(imgs[0]&&imgs[0].src);
+  const metas=[it.date?`<span class="chip">${esc(it.date)}</span>`:'',it.tag?`<span class="chip ${it.chipStyle==='v'?'v':''}">${esc(it.tag)}</span>`:''].join('');
+  return `<article class="card item reveal${open?' clk':''}" data-c="${esc(cats)}"${open?` data-open="${esc(key)}"`:''}>
+    ${cover?`<div class="cimg"><img loading="lazy" src="${esc(safeUrl(cover))}" alt="" onerror="this.parentNode.remove()">${imgs.length>1?`<span class="more">+${imgs.length-1} photos</span>`:''}</div>`:''}
+    ${it.icon?`<div class="icon">${esc(it.icon)}</div>`:''}
+    ${metas?`<div class="meta">${metas}</div>`:''}
+    ${it.title?`<h3>${esc(it.title)}</h3>`:''}
+    ${rt(it.text)}
+    ${csv(it.chips).length?`<div class="chips" style="margin-top:12px">${csv(it.chips).map(c=>`<span class="chip ${it.chipStyle==='v'?'v':''}">${esc(c)}</span>`).join('')}</div>`:''}
+    ${facts(it.facts)}
+    ${open?'<span class="more-l">View details →</span>':''}
+    ${it.link?`<a class="more-l" href="${esc(safeUrl(it.link))}" target="_blank" rel="noopener">${esc(it.linkLabel||'Open link')} ↗</a>`:''}
+  </article>`;
+}
+function block(b,sec,bi){
+  const t=b.type;
+  if(t==='text')return `<div class="blk">${rt(b.text)}</div>`;
+  if(t==='heading')return `<h3 class="sub-h blk-heading">${esc(b.text)}</h3>`;
+  if(t==='chips')return `<div class="blk chips">${list(b.items).map(c=>`<span class="chip ${c.style==='v'?'v':''}">${esc(c.text)}</span>`).join('')}</div>`;
+  if(t==='stats'){const c=num(b.columns,4);return `<div class="blk grid g${c} reveal">${list(b.items).map(s=>`<div class="card stat">${s.kicker?`<small>${esc(s.kicker)}</small>`:''}<b>${esc(s.value)}</b><span>${esc(s.label)}</span></div>`).join('')}</div>`}
+  if(t==='timeline')return `<div class="blk timeline reveal">${list(b.items).map((i,ii)=>{const key=i.id||`${sec.id||'s'}-${bi}-${ii}`;ITEMS[key]={it:i,sec,b};const open=hasPage(i,b);
+    return `<div class="t-item${open?' clk':''}"${open?` data-open="${esc(key)}"`:''}><div class="t-date">${esc(i.date)}</div><h4>${esc(i.title)}</h4>${rt(i.text)}${facts(i.facts)}${open?'<span class="more-l">View details →</span>':''}</div>`}).join('')}</div>`;
+  if(t==='cards'){
+    const c=num(b.columns,3),items=list(b.items);
+    const fl=list(b.filters).filter(f=>f&&f.key);
+    const filters=fl.length?`<div class="filters"><button class="filter active" data-f="all">All</button>${fl.map(f=>`<button class="filter" data-f="${esc(String(f.key).toLowerCase())}">${esc(f.label||f.key)}</button>`).join('')}</div>`:'';
+    const body=items.map((it,ii)=>card(it,b,sec,bi,ii)).join('');
+    return `<div class="blk blkf">${filters}${b.variant==='row'?`<div class="rows">${body}</div>`:`<div class="grid g${c}">${body}</div>`}</div>`;
+  }
+  if(t==='gallery'){
+    const g=gallery(b.images,b.layout,b.columns);
+    if(g)return `<div class="blk">${g}</div>`;
+    return b.emptyText?`<div class="blk empty">${esc(b.emptyText)}</div>`:'';
+  }
+  if(t==='callout'){
+    const img=b.image?`<div class="cbox"><img src="${esc(safeUrl(b.image))}" alt="" onerror="this.closest('.callout').classList.add('noimg');this.parentNode.remove()"></div>`:'';
+    return `<div class="blk callout c-${esc(b.style||'plain')}${img?'':' noimg'} reveal"><div>${b.title?`<h3>${esc(b.title)}</h3>`:''}${rt(b.text)}${btnRow(b.buttons)}</div>${img}</div>`;
+  }
+  if(t==='buttons')return `<div class="blk">${btnRow(b.items)}</div>`;
+  if(t==='bars')return `<div class="blk card reveal">${list(b.items).map(i=>`<div class="bar"><div><span>${esc(i.label)}</span><span>${esc(i.note)}</span></div><i><u data-w="${Math.max(0,Math.min(100,num(i.value,0)))}"></u></i></div>`).join('')}</div>`;
+  if(t==='code')return `<div class="blk code">${esc(b.text)}</div>`;
+  if(t==='video'){
+    const u=String(b.url||''),m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
+    if(m)return `<div class="blk video"><iframe src="https://www.youtube.com/embed/${m[1]}" allowfullscreen loading="lazy" title="${esc(b.title||'Video')}"></iframe></div>`;
+    return u?`<div class="blk">${btn({label:(b.title||'Watch video')+' ↗',href:u,style:'outline'})}</div>`:'';
+  }
+  return '';
+}
+
+/* ---------- sections ---------- */
+function hero(s){
+  const ini=esc((D.site&&D.site.logo)||'IA');
+  return `<section class="hero" id="${esc(s.id||'home')}"><canvas id="heroNeurons" aria-hidden="true"></canvas><div class="wrap hero-grid"><div>
+    ${s.badge?`<span class="badge"><i class="dot"></i> ${esc(s.badge)}</span>`:''}
+    ${s.kicker?`<div class="kicker">${esc(s.kicker)}</div>`:''}
+    <h1>${esc(s.title).replace(/\*(.+?)\*/g,'<span>$1</span>')}</h1>
+    ${s.lead?`<p class="lead">${esc(s.lead)}</p>`:''}
+    ${s.quote?`<p class="quote">${esc(s.quote)}</p>`:''}
+    ${btnRow(s.buttons)}
+  </div><div class="avatar"><div class="in"><span>${ini}</span>${s.image?`<img src="${esc(safeUrl(s.image))}" alt="" onerror="this.remove()">`:''}</div>${s.location?`<span class="loc">${esc(s.location)}</span>`:''}</div></div>
+  <svg class="wave" viewBox="0 0 1440 70" preserveAspectRatio="none"><path d="M0,40 C240,80 480,0 720,30 C960,60 1200,70 1440,20 L1440,70 L0,70 Z" fill="#d9f4f1"/></svg></section>`;
+}
+function statsBar(s){
+  const it=list(s.items);if(!it.length)return '';
+  return `<div class="stats" id="${esc(s.id||'stats')}"><div class="wrap reveal"><div class="grid g4">${it.map(x=>`<div class="stat">${x.kicker?`<small>${esc(x.kicker)}</small>`:''}<b>${esc(x.value)}</b><span>${esc(x.label)}</span></div>`).join('')}</div></div></div>`;
+}
+function section(s,full){
+  const bg=['alt','violet'].includes(s.bg)?' bg-'+s.bg:'';
+  const pg=s.page&&!full,sub=pg&&s.teaserText?s.teaserText:s.subtitle;
+  const bl=list(s.blocks).map((b,bi)=>({b,bi})).filter(x=>x.b&&(!pg||x.b.teaser));
+  return `<section ${full?'':`id="${esc(s.id||'')}" `}data-theme="${esc(s.theme||'')}" class="${bg.trim()}"><div class="wrap">
+    ${s.eyebrow?`<span class="eyebrow">${esc(s.eyebrow)}</span>`:''}
+    ${s.title?`<h2 class="sec-title">${esc(s.title)}</h2>`:''}
+    ${sub?`<p class="sec-sub">${esc(sub)}</p>`:''}
+    ${bl.map(x=>block(x.b,s,x.bi)).join('')}
+    ${pg?`<div class="btns teaser-btn"><a class="btn btn-teal" href="#/s/${esc(s.id)}">${esc(s.teaserButton||'Open the full page →')}</a></div>`:''}
+  </div></section>`;
+}
+function contact(s){
+  return `<div class="wrap"><div class="contact-grid"><div>
+    <h2 class="sec-title" style="color:#fff">${esc(s.title)}</h2><p>${esc(s.text)}</p>
+    <div class="c-links">${list(s.links).map(l=>{const h=safeUrl(l.href),ext=/^https?:/i.test(h);return `<a class="c-link" href="${esc(h)}"${ext?' target="_blank" rel="noopener"':''}>${esc(l.icon)} <span><small>${esc(l.label)}</small>${esc(l.value)}</span></a>`}).join('')}</div>
+  </div>${s.cvTitle?`<div class="cv-box"><h3>${esc(s.cvTitle)}</h3><p style="margin:10px 0 20px">${esc(s.cvText)}</p>${btn({label:s.cvLabel||'Download',href:s.cvHref,style:'primary'})}</div>`:''}</div>
+  <div class="copy">${esc((D.site||{}).footer||'')} <a href="admin.html">·</a></div></div>`;
+}
+
+function render(){
+  GAL=[];ITEMS={};PAGES={};
+  const S=D.site||{},secs=list(D.sections).filter(s=>s&&s.visible!==false);
+  document.title=S.title||'Portfolio';
+  const md=document.querySelector('meta[name=description]');if(md&&S.description)md.content=S.description;
+  $('brandName').textContent=S.brand||'';$('brandSub').textContent=S.tagline||'';$('logo').textContent=S.logo||'';
+  $('navCta').textContent=S.navCta||'Contact';
+  $('navList').innerHTML=secs.filter(s=>s.nav).map(s=>`<li><a href="${s.page&&s.type==='section'?'#/s/':'#'}${esc(s.id)}" data-id="${esc(s.id)}">${esc(s.nav)}</a></li>`).join('');
+  $('main').innerHTML=secs.filter(s=>s.type!=='contact').map(s=>s.type==='hero'?hero(s):s.type==='stats'?statsBar(s):section(s)).join('');
+  secs.filter(s=>s.page&&s.type==='section').forEach(s=>{PAGES[s.id]=section(s,true)});
+  const c=secs.find(s=>s.type==='contact');
+  $('contact').innerHTML=c?contact(c):'';$('contact').style.display=c?'':'none';
+  if(c)$('contact').id=c.id||'contact';
+  observe();route();drawBig();drawRibbons();
+}
+
+/* ---------- detail pages ---------- */
+function showDetail(key){
+  const e=ITEMS[key];if(!e){location.hash='';return}
+  const {it,sec}=e,imgs=list(it.images),back=sec.id?(sec.page?'#/s/':'#')+sec.id:'#';
+  const lk=list(it.links).filter(l=>l&&l.url);
+  const metas=[it.date?`<span class="chip">${esc(it.date)}</span>`:'',it.tag?`<span class="chip ${it.chipStyle==='v'?'v':''}">${esc(it.tag)}</span>`:''].join('');
+  $('detail').innerHTML=`<div class="wrap narrow"><a class="back" href="${esc(back)}">← Back${sec.title?' to '+esc(sec.title):''}</a>
+    ${metas?`<div class="meta">${metas}</div>`:''}<h1>${esc(it.title)}</h1>${facts(it.facts)}
+    ${lk.length?`<div class="links">${lk.map(l=>btn({label:(l.label||'Open link')+' ↗',href:l.url,style:'outline'})).join('')}</div>`:''}
+    ${gallery(imgs,it.layout||'grid',it.cols)}
+    ${rt(it.body&&String(it.body).trim()?it.body:it.text)}
+    ${!imgs.some(x=>x&&x.src)&&!(it.body&&String(it.body).trim())&&!lk.length&&!it.text?'<div class="note">More details and photos will be added soon.</div>':''}
+    ${it.link?`<div class="btns">${btn({label:(it.linkLabel||'Open link')+' ↗',href:it.link,style:'teal'})}</div>`:''}</div>`;
+  $('main').style.display='none';$('detail').className='';$('detail').style.display='block';setTheme(sec.theme==='human'?'human':'');
+  document.title=(it.title||'')+' | '+((D.site||{}).brand||'');window.scrollTo(0,0);
+}
+function setTheme(t){document.body.dataset.theme=t||''}
+function showSection(id){
+  const sec=list(D.sections).find(s=>s&&s.id===id&&s.page),html=PAGES[id];
+  if(!sec||!html){location.hash='';return}
+  $('detail').innerHTML=`<div class="wrap"><a class="back" href="#home">← Back to home</a></div>${html}`;
+  $('main').style.display='none';$('detail').className='spage';$('detail').style.display='block';
+  setTheme(sec.theme==='human'?'human':'');document.title=(sec.title||sec.nav||'')+' | '+((D.site||{}).brand||'');
+  window.scrollTo(0,0);observe();
+}
+function route(){
+  const h=decodeURIComponent(location.hash||'');
+  if(h.startsWith('#/p/')){showDetail(h.slice(4));return}
+  if(h.startsWith('#/s/')){showSection(h.slice(4));return}
+  $('detail').style.display='none';$('main').style.display='';setTheme('');
+  document.title=(D.site||{}).title||document.title;
+  const id=h.slice(1);if(id)setTimeout(()=>{const el=document.getElementById(id);el&&el.scrollIntoView()},40);
+}
+addEventListener('hashchange',()=>{if(D)route()});
+
+/* ---------- interactions ---------- */
+const burger=$('burger'),nav=$('nav');
+burger.addEventListener('click',()=>{const o=nav.classList.toggle('open');burger.classList.toggle('open',o);burger.setAttribute('aria-expanded',o)});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');burger.classList.remove('open')}});
+
+let LB=[],LBi=0;
+function showLB(){const p=LB[LBi];$('lbImg').src=p.src;$('lbCap').textContent=p.caption||''}
+document.addEventListener('click',e=>{
+  const sl=e.target.closest('[data-sl]');
+  if(sl){const g=sl.parentNode.querySelector('.gal');g.scrollBy({left:(+sl.dataset.sl)*g.clientWidth*.8,behavior:'smooth'});return}
+  const fg=e.target.closest('figure[data-g]');
+  if(fg){LB=GAL[+fg.dataset.g]||[];LBi=+fg.dataset.i;if(LB[LBi]){showLB();$('lb').classList.add('open')}return}
+  const f=e.target.closest('.filter');
+  if(f){const box=f.closest('.blkf');box.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));f.classList.add('active');
+    const k=f.dataset.f;box.querySelectorAll('[data-c]').forEach(it=>it.classList.toggle('hide',k!=='all'&&!it.dataset.c.split(' ').includes(k)));return}
+  const op=e.target.closest('[data-open]');
+  if(op&&!e.target.closest('a')){location.hash='#/p/'+encodeURIComponent(op.dataset.open);return}
+  if(e.target.closest('#lb')){
+    if(e.target.classList.contains('p')){LBi=(LBi-1+LB.length)%LB.length;showLB()}
+    else if(e.target.classList.contains('n')){LBi=(LBi+1)%LB.length;showLB()}
+    else if(e.target.classList.contains('x')||e.target===$('lb'))$('lb').classList.remove('open');
+  }
+});
+document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('open'))return;
+  if(e.key==='Escape')$('lb').classList.remove('open');
+  if(e.key==='ArrowRight'){LBi=(LBi+1)%LB.length;showLB()}
+  if(e.key==='ArrowLeft'){LBi=(LBi-1+LB.length)%LB.length;showLB()}});
+
+let io=null,so=null;
+function observe(){
+  if(io)io.disconnect();if(so)so.disconnect();
+  io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-w]').forEach(u=>u.style.width=u.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.08});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const links=[...nav.querySelectorAll('a')];
+  so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.dataset.id===e.target.id));
+    if($('main').style.display!=='none')setTheme(e.target.dataset.theme==='human'?'human':'')}}),{rootMargin:'-45% 0px -50% 0px'});
+  document.querySelectorAll('main section[id]').forEach(s=>so.observe(s));
+}
+
+(async()=>{
+  try{const r=await fetch('content.json?v='+Date.now());if(!r.ok)throw new Error('HTTP '+r.status);D=await r.json();render()}
+  catch(e){console.warn('content.json not loaded, using built-in copy',e);
+    try{D=JSON.parse($('fallback').textContent);render();return}catch(_){}$('main').innerHTML='<section><div class="wrap"><div class="empty">The content could not be loaded. Please refresh the page.</div></div></section>'}
+})();
+
+
+/* ---------- big neurons (hero) + awareness ribbons (Ma'ak theme) ---------- */
+function rng(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+function drawBig(){
+  const c=$('heroNeurons');if(!c)return;
+  const p=c.parentNode,d=Math.min(devicePixelRatio||1,2),W=p.offsetWidth,H=p.offsetHeight;if(!W||!H)return;
+  c.width=W*d;c.height=H*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);x.lineCap='round';
+  const R=rng(23),n=Math.max(4,Math.round(W*H/150000)),pts=[];
+  for(let i=0;i<n*6&&pts.length<n;i++){const px=R()*W,py=R()*H;if(pts.every(q=>Math.hypot(q.x-px,q.y-py)>260))pts.push({x:px,y:py})}
+  const grow=(x0,y0,a,len,w,dep,col)=>{
+    const b=(R()-.5)*.8,ex=x0+Math.cos(a+b)*len,ey=y0+Math.sin(a+b)*len,cx=x0+Math.cos(a-b*.6)*len*.55,cy=y0+Math.sin(a-b*.6)*len*.55;
+    x.lineWidth=w;x.beginPath();x.moveTo(x0,y0);x.quadraticCurveTo(cx,cy,ex,ey);x.stroke();
+    if(dep>0){const k=2;for(let i=0;i<k;i++)grow(ex,ey,a+b+(i?1:-1)*(.35+R()*.45),len*(.72+R()*.12),Math.max(.5,w*.7),dep-1,col)}
+    else{x.fillStyle=col;x.beginPath();x.arc(ex,ey,1.3,0,6.28);x.fill()}
+  };
+  pts.forEach(q=>{
+    const v=R()<.3,rgb=v?'200,190,255':'190,255,248',col=`rgba(${rgb},.38)`;
+    x.strokeStyle=col;
+    const k=5+Math.floor(R()*3),base=R()*6.28;
+    for(let i=0;i<k;i++)grow(q.x,q.y,base+i*6.28/k+(R()-.5)*.5,60+R()*45,1.5,4,col);
+    let g=x.createRadialGradient(q.x,q.y,0,q.x,q.y,26);g.addColorStop(0,`rgba(${rgb},.5)`);g.addColorStop(1,`rgba(${rgb},0)`);
+    x.fillStyle=g;x.beginPath();x.arc(q.x,q.y,26,0,6.28);x.fill();
+    x.fillStyle=`rgba(${rgb},.85)`;x.beginPath();x.arc(q.x,q.y,5.5,0,6.28);x.fill();
+  });
+}
+const RIBBON=new Path2D('M34 94 L58 52 C72 28 64 8 50 8 C36 8 28 28 42 52 L66 94');
+function drawRibbons(){
+  const c=$('ribbons');if(!c)return;
+  const d=Math.min(devicePixelRatio||1,1.5),W=innerWidth,H=innerHeight;
+  c.width=W*d;c.height=H*d;const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,W,H);
+  const gold=(D&&D.site&&D.site.ribbon)==='gold',col=gold?'196,135,0':'96,76,196';
+  const R=rng(5),cols=W<700?3:5,rows=W<700?4:3;
+  for(let i=0;i<cols;i++)for(let j=0;j<rows;j++){
+    const s=(W<700?70:90)+R()*80,px=(i+.2+R()*.6)*W/cols,py=(j+.2+R()*.6)*H/rows;
+    x.save();x.translate(px,py);x.rotate((R()-.5)*.9);x.scale(s/100,s/100);x.translate(-50,-50);
+    x.strokeStyle=`rgba(${col},${(.2+R()*.12).toFixed(3)})`;x.lineWidth=9;x.lineCap='round';x.lineJoin='round';x.stroke(RIBBON);x.restore();
+  }
+}
+let rz=0;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(()=>{drawBig();drawRibbons()},150)});
+
+/* Neuron background: dendritic trees with traveling impulses */
+(function(){
+  const cv=document.getElementById('neurons'),ctx=cv.getContext('2d');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let W,H,dpr,layer,trees=[],pulses=[],running=false;
+  const R=(a,b)=>a+Math.random()*(b-a);
+  function branch(pts,ang,len,depth,out){
+    const from=pts.length-1,p=pts.slice();let [x,y]=p[p.length-1],a=ang;
+    for(let i=0;i<7;i++){a+=R(-.28,.28);x+=Math.cos(a)*len/7;y+=Math.sin(a)*len/7;p.push([x,y]);}
+    out.push({p,from,depth});
+    if(depth>0){const k=Math.random()<.75?2:1;for(let j=0;j<k;j++)branch(p,a+R(-.9,.9),len*R(.55,.78),depth-1,out);}
+  }
+  function build(){
+    dpr=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;
+    cv.width=W*dpr;cv.height=H*dpr;
+    const n=Math.max(5,Math.min(13,Math.round(W*H/140000))),s=W<700?.65:1;
+    trees=[];pulses=[];
+    for(let i=0;i<n;i++){
+      const x=R(.03,.97)*W,y=R(.03,.97)*H,paths=[],arms=(R(5,8))|0;
+      for(let k=0;k<arms;k++)branch([[x,y]],k/arms*Math.PI*2+R(-.3,.3),R(70,120)*s,3,paths);
+      paths.forEach(b=>{b.len=[0];for(let i=1;i<b.p.length;i++)b.len.push(b.len[i-1]+Math.hypot(b.p[i][0]-b.p[i-1][0],b.p[i][1]-b.p[i-1][1]));});
+      trees.push({x,y,r:R(5,8)*s,paths});
+    }
+    layer=document.createElement('canvas');layer.width=cv.width;layer.height=cv.height;
+    const c=layer.getContext('2d');c.scale(dpr,dpr);c.lineCap='round';
+    trees.forEach(t=>{
+      t.paths.forEach(b=>{
+        c.beginPath();c.moveTo(b.p[b.from][0],b.p[b.from][1]);
+        for(let i=b.from+1;i<b.p.length;i++)c.lineTo(b.p[i][0],b.p[i][1]);
+        c.strokeStyle='rgba(14,154,167,'+(.2+b.depth*.045)+')';c.lineWidth=.8+b.depth*.55;c.stroke();
+        const e=b.p[b.p.length-1];c.beginPath();c.arc(e[0],e[1],1.7,0,7);c.fillStyle='rgba(124,111,214,.4)';c.fill();
+      });
+      const g=c.createRadialGradient(t.x,t.y,0,t.x,t.y,t.r*2.6);
+      g.addColorStop(0,'rgba(45,212,197,.8)');g.addColorStop(1,'rgba(45,212,197,0)');
+      c.fillStyle=g;c.beginPath();c.arc(t.x,t.y,t.r*2.6,0,7);c.fill();
+      c.beginPath();c.arc(t.x,t.y,t.r,0,7);c.fillStyle='rgba(14,154,167,.5)';c.fill();
+    });
+  }
+  function pos(b,d){const L=b.len;let i=1;while(i<L.length-1&&L[i]<d)i++;const t=(d-L[i-1])/((L[i]-L[i-1])||1);return[b.p[i-1][0]+(b.p[i][0]-b.p[i-1][0])*t,b.p[i-1][1]+(b.p[i][1]-b.p[i-1][1])*t];}
+  function frame(){
+    ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,W,H);ctx.drawImage(layer,0,0,W,H);
+    if(still)return;
+    if(Math.random()<.05&&pulses.length<14){const t=trees[(Math.random()*trees.length)|0],b=t.paths[(Math.random()*t.paths.length)|0];pulses.push({b,d:0,v:R(1.2,2.4)});}
+    pulses=pulses.filter(p=>{
+      p.d+=p.v;if(p.d>=p.b.len[p.b.len.length-1])return false;
+      const[x,y]=pos(p.b,p.d),g=ctx.createRadialGradient(x,y,0,x,y,9);
+      g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.35,'rgba(45,212,197,.75)');g.addColorStop(1,'rgba(45,212,197,0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,9,0,7);ctx.fill();return true;
+    });
+    requestAnimationFrame(frame);
+  }
+  build();frame();
+  let tm;addEventListener('resize',()=>{clearTimeout(tm);tm=setTimeout(()=>{build();if(still)frame();},250)});
+  if(!still)requestAnimationFrame(()=>{});
+})();
+</script>
+</body>
+</html>
