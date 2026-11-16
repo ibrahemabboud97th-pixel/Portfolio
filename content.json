@@ -127,12 +127,18 @@
             {
               "icon": "🎯",
               "title": "Mission",
-              "text": "To use medical science for patients through new research, especially in neuroscience, neurodegenerative disease and deep brain stimulation, and to serve the sick and the vulnerable."
+              "text": "To use medical science for patients through new research, especially in neuroscience, neurodegenerative disease and deep brain stimulation, and to serve the sick and the vulnerable.",
+              "images": [],
+              "links": [],
+              "id": "mission"
             },
             {
               "icon": "💙",
               "title": "Core values",
-              "text": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity"
+              "text": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity",
+              "images": [],
+              "links": [],
+              "id": "core-values"
             }
           ]
         }
@@ -155,22 +161,34 @@
             {
               "date": "2023",
               "title": "Residency begins",
-              "text": "Perioperative care for diverse surgical cases, with a focus on neuropharmacology and preoperative optimization for patients with neurological or psychiatric conditions."
+              "text": "Perioperative care for diverse surgical cases, with a focus on neuropharmacology and preoperative optimization for patients with neurological or psychiatric conditions.",
+              "images": [],
+              "links": [],
+              "id": "residency-begins"
             },
             {
               "date": "Ongoing",
               "title": "Neuro-ICU & surgical ICU",
-              "text": "Daily neurological assessment of neurocritical patients (stroke, TBI), managing delirium and sedation-related altered consciousness; supervising first-year residents and protocol adherence."
+              "text": "Daily neurological assessment of neurocritical patients (stroke, TBI), managing delirium and sedation-related altered consciousness; supervising first-year residents and protocol adherence.",
+              "images": [],
+              "links": [],
+              "id": "neuro-icu-surgical-icu"
             },
             {
               "date": "Ongoing",
               "title": "Emergency on-call",
-              "text": "Multiple-trauma cases with neurological and vital assessment in the surgical emergency department."
+              "text": "Multiple-trauma cases with neurological and vital assessment in the surgical emergency department.",
+              "images": [],
+              "links": [],
+              "id": "emergency-on-call"
             },
             {
               "date": "Hospital initiatives",
               "title": "Protocols & forms",
-              "text": "Contributed to the pre-operative preparation form and hospital-specific protocols for surgical preparation."
+              "text": "Contributed to the pre-operative preparation form and hospital-specific protocols for surgical preparation.",
+              "images": [],
+              "links": [],
+              "id": "protocols-forms"
             }
           ],
           "pages": true
@@ -186,7 +204,9 @@
               "text": "- 900+ surgeries assisted (general, spinal, sedation)\n- 11 surgeries for critical neurological patients\n- 30+ central venous catheters\n- 70+ anesthetic lumbar punctures, plus diagnostic and therapeutic punctures",
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "links": [],
+              "id": "procedures-volume"
             },
             {
               "icon": "🎓",
@@ -194,7 +214,9 @@
               "text": "Clinical anesthesia lessons for 4th-year medical students: drug effects, resuscitation, airway management and clinical cases; lectures to colleagues on advanced ICU topics.",
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "links": [],
+              "id": "teaching"
             },
             {
               "icon": "🧠",
@@ -202,7 +224,9 @@
               "text": "Advanced neuromonitoring such as EEG during surgery and in the ICU is still missing locally. I aim to turn my theoretical training in it into practice.",
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "links": [],
+              "id": "looking-ahead"
             }
           ],
           "pages": true
@@ -261,7 +285,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "igg-fusion-proteins-for-neurological-disease"
             },
             {
               "tag": "In silico · 2026",
@@ -272,7 +297,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "novel-protein-design-for-acute-stroke"
             },
             {
               "tag": "Multi-center",
@@ -282,7 +308,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "global-neurotrauma-outcomes-study-spine"
             },
             {
               "tag": "Oncology",
@@ -292,7 +319,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "pediatric-oncology-records"
             },
             {
               "tag": "Publication · 2023",
@@ -302,7 +330,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "breast-cancer-awareness-on-the-syrian-coast"
             },
             {
               "tag": "Next",
@@ -313,7 +342,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "body": ""
+              "body": "",
+              "id": "neuromatch-based-research-project"
             }
           ]
         },
@@ -365,15 +395,24 @@
           "items": [
             {
               "title": "📄 Publication",
-              "text": "Annals of Medicine & Surgery, 2023."
+              "text": "Annals of Medicine & Surgery, 2023.",
+              "images": [],
+              "links": [],
+              "id": "publication"
             },
             {
               "title": "🏅 Certificate of Appreciation",
-              "text": "18th Scientific Conference, Faculty of Medicine, Latakia University, for research and scientific contributions."
+              "text": "18th Scientific Conference, Faculty of Medicine, Latakia University, for research and scientific contributions.",
+              "images": [],
+              "links": [],
+              "id": "certificate-of-appreciation"
             },
             {
               "title": "🎤 Presentations",
-              "text": "Oral presentation of the fusion protein review; participant at the 2nd Molecular Pathology Conference in Syria."
+              "text": "Oral presentation of the fusion protein review; participant at the 2nd Molecular Pathology Conference in Syria.",
+              "images": [],
+              "links": [],
+              "id": "presentations"
             }
           ]
         },
@@ -860,29 +899,47 @@
           "items": [
             {
               "title": "🧬 Molecular biology",
-              "chips": "Recombinant plasmid insertion (E. coli), Selective agar culture, Colony PCR, Gel electrophoresis, Cloning"
+              "chips": "Recombinant plasmid insertion (E. coli), Selective agar culture, Colony PCR, Gel electrophoresis, Cloning",
+              "images": [],
+              "links": [],
+              "id": "molecular-biology"
             },
             {
               "title": "🔬 Cell culture & analysis",
-              "chips": "Aseptic mammalian culture, Cell counting, Transient transfection (GFP / mCherry / GH), Fluorescence microscopy, Plate reader, Flow cytometry"
+              "chips": "Aseptic mammalian culture, Cell counting, Transient transfection (GFP / mCherry / GH), Fluorescence microscopy, Plate reader, Flow cytometry",
+              "images": [],
+              "links": [],
+              "id": "cell-culture-analysis"
             },
             {
               "title": "🧪 Protein analysis",
-              "chips": "Cell lysis, FPLC (ÄKTA), Affinity purification, Bradford, SDS-PAGE, Western blot, Sandwich ELISA, CBA"
+              "chips": "Cell lysis, FPLC (ÄKTA), Affinity purification, Bradford, SDS-PAGE, Western blot, Sandwich ELISA, CBA",
+              "images": [],
+              "links": [],
+              "id": "protein-analysis"
             },
             {
               "title": "💻 Bioinformatics",
               "chipStyle": "v",
-              "chips": "NCBI · EBI · UniProt · PubMed, Linux & CLI, BLAST, Clustal Omega · MAFFT · MUSCLE · T-Coffee · COBALT, Jalview · WebLogo, Phylogenetics, VCF · HGVS · Ensembl VEP"
+              "chips": "NCBI · EBI · UniProt · PubMed, Linux & CLI, BLAST, Clustal Omega · MAFFT · MUSCLE · T-Coffee · COBALT, Jalview · WebLogo, Phylogenetics, VCF · HGVS · Ensembl VEP",
+              "images": [],
+              "links": [],
+              "id": "bioinformatics"
             },
             {
               "title": "🧠 Neuroscience & modeling",
               "chipStyle": "v",
-              "chips": "Neurophysiology & neuroanatomy, Neuroplasticity & neurocircuitry, fMRI & EEG principles, Python, GLMs · Dynamical systems · Deep learning · RL"
+              "chips": "Neurophysiology & neuroanatomy, Neuroplasticity & neurocircuitry, fMRI & EEG principles, Python, GLMs · Dynamical systems · Deep learning · RL",
+              "images": [],
+              "links": [],
+              "id": "neuroscience-modeling"
             },
             {
               "title": "🗣️ Communication",
-              "chips": "Clinical teaching, Scientific presentation, Patient communication, Debate training, Dialogue facilitation"
+              "chips": "Clinical teaching, Scientific presentation, Patient communication, Debate training, Dialogue facilitation",
+              "images": [],
+              "links": [],
+              "id": "communication"
             }
           ]
         },
@@ -1137,7 +1194,10 @@
             {
               "date": "2015 – 2022 · Latakia",
               "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
-              "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years."
+              "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years.",
+              "images": [],
+              "links": [],
+              "id": "doctor-of-medicine-md-latakia-university-formerl"
             }
           ]
         },
@@ -1314,18 +1374,6 @@
               "body": ""
             },
             {
-              "id": "teaching-students",
-              "title": "Teaching anesthesia students",
-              "cats": "teaching",
-              "text": "Clinical lessons and lectures at the anesthesia department.",
-              "images": [],
-              "layout": "masonry",
-              "cols": "3",
-              "links": [],
-              "facts": [],
-              "body": ""
-            },
-            {
               "id": "maak-activities",
               "title": "Ma'ak: activities with children",
               "cats": "maak",
@@ -1456,17 +1504,26 @@
             {
               "icon": "🔭",
               "title": "Neuroscience research",
-              "text": "Move to larger research labs to take my goals to the next level, building toward PhD research in cognitive neuroscience."
+              "text": "Move to larger research labs to take my goals to the next level, building toward PhD research in cognitive neuroscience.",
+              "images": [],
+              "links": [],
+              "id": "neuroscience-research"
             },
             {
               "icon": "⚡",
               "title": "Applied neuromonitoring",
-              "text": "Bring EEG-based monitoring into the operating room and the ICU."
+              "text": "Bring EEG-based monitoring into the operating room and the ICU.",
+              "images": [],
+              "links": [],
+              "id": "applied-neuromonitoring"
             },
             {
               "icon": "🌱",
               "title": "Scaling impact",
-              "text": "Keep expanding Ma'ak's model to other hospitals and governorates, and continue spreading medical and neuroscience knowledge."
+              "text": "Keep expanding Ma'ak's model to other hospitals and governorates, and continue spreading medical and neuroscience knowledge.",
+              "images": [],
+              "links": [],
+              "id": "scaling-impact"
             }
           ]
         },
