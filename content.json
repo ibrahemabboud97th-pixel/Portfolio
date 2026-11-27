@@ -130,7 +130,8 @@
               "text": "To use medical science for patients through new research, especially in neuroscience, neurodegenerative disease and deep brain stimulation, and to serve the sick and the vulnerable.",
               "images": [],
               "links": [],
-              "id": "mission"
+              "id": "mission",
+              "facts": []
             },
             {
               "icon": "💙",
@@ -138,9 +139,12 @@
               "text": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity",
               "images": [],
               "links": [],
-              "id": "core-values"
+              "id": "core-values",
+              "facts": [],
+              "chips": "Compassion · Cooperation · Giving · Honesty & transparency · Responsibility · Scientific approach · Renewal & creativity"
             }
-          ]
+          ],
+          "filters": []
         }
       ],
       "theme": "neuro"
