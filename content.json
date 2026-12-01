@@ -34,6 +34,11 @@
           "label": "Download CV",
           "href": "cv/Ibrahem_Abboud_CV.pdf",
           "style": "ghost"
+        },
+        {
+          "label": "Button",
+          "href": "#",
+          "style": "teal"
         }
       ],
       "image": "images/profile.jpg",
