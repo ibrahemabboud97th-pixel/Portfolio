@@ -258,7 +258,7 @@
       "blocks": [
         {
           "type": "callout",
-          "style": "plain",
+          "style": "gradient",
           "title": "🔬 My research identity",
           "text": "",
           "image": "",
@@ -273,7 +273,8 @@
               "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb",
               "style": "outline"
             }
-          ]
+          ],
+          "teaser": true
         },
         {
           "type": "cards",
