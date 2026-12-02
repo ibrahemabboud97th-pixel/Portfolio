@@ -156,6 +156,13 @@
         {
           "type": "text",
           "text": "**2015 - 2022**\nFinal grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
+        },
+        {
+          "type": "gallery",
+          "layout": "grid",
+          "columns": "3",
+          "emptyText": "",
+          "images": []
         }
       ]
     },
