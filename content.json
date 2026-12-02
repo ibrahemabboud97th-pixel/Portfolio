@@ -923,21 +923,24 @@
               "chips": "Recombinant plasmid insertion (E. coli), Selective agar culture, Colony PCR, Gel electrophoresis, Cloning",
               "images": [],
               "links": [],
-              "id": "molecular-biology"
+              "id": "molecular-biology",
+              "facts": []
             },
             {
               "title": "🔬 Cell culture & analysis",
               "chips": "Aseptic mammalian culture, Cell counting, Transient transfection (GFP / mCherry / GH), Fluorescence microscopy, Plate reader, Flow cytometry",
               "images": [],
               "links": [],
-              "id": "cell-culture-analysis"
+              "id": "cell-culture-analysis",
+              "facts": []
             },
             {
               "title": "🧪 Protein analysis",
               "chips": "Cell lysis, FPLC (ÄKTA), Affinity purification, Bradford, SDS-PAGE, Western blot, Sandwich ELISA, CBA",
               "images": [],
               "links": [],
-              "id": "protein-analysis"
+              "id": "protein-analysis",
+              "facts": []
             },
             {
               "title": "💻 Bioinformatics",
@@ -945,7 +948,8 @@
               "chips": "NCBI · EBI · UniProt · PubMed, Linux & CLI, BLAST, Clustal Omega · MAFFT · MUSCLE · T-Coffee · COBALT, Jalview · WebLogo, Phylogenetics, VCF · HGVS · Ensembl VEP",
               "images": [],
               "links": [],
-              "id": "bioinformatics"
+              "id": "bioinformatics",
+              "facts": []
             },
             {
               "title": "🧠 Neuroscience & modeling",
@@ -953,16 +957,19 @@
               "chips": "Neurophysiology & neuroanatomy, Neuroplasticity & neurocircuitry, fMRI & EEG principles, Python, GLMs · Dynamical systems · Deep learning · RL",
               "images": [],
               "links": [],
-              "id": "neuroscience-modeling"
+              "id": "neuroscience-modeling",
+              "facts": []
             },
             {
               "title": "🗣️ Communication",
               "chips": "Clinical teaching, Scientific presentation, Patient communication, Debate training, Dialogue facilitation",
               "images": [],
               "links": [],
-              "id": "communication"
+              "id": "communication",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "heading",
@@ -979,12 +986,12 @@
             {
               "label": "English",
               "note": "C1",
-              "value": "85"
+              "value": "80"
             },
             {
               "label": "German",
-              "note": "A2",
-              "value": "35"
+              "note": "A1 - A2",
+              "value": "25"
             }
           ]
         }
