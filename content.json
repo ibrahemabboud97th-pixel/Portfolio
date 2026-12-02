@@ -1280,7 +1280,8 @@
               ],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "icon": "🌊",
@@ -1291,7 +1292,8 @@
               "links": [],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "icon": "🎙️",
@@ -1302,7 +1304,8 @@
               "links": [],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "icon": "🤝",
@@ -1313,7 +1316,8 @@
               "links": [],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "icon": "👨‍🏫",
@@ -1324,7 +1328,8 @@
               "links": [],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "icon": "📣",
@@ -1335,9 +1340,11 @@
               "links": [],
               "images": [],
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "gallery",
@@ -1575,6 +1582,33 @@
         }
       ],
       "theme": "neuro"
+    },
+    {
+      "type": "section",
+      "id": "education",
+      "nav": "Education",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "",
+      "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
+      "subtitle": "",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
+        },
+        {
+          "type": "stats",
+          "columns": "4",
+          "items": [
+            {
+              "kicker": "",
+              "value": "2015 - 2022",
+              "label": ""
+            }
+          ]
+        }
+      ]
     },
     {
       "type": "contact",
