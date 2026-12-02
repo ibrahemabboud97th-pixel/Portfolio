@@ -444,7 +444,8 @@
       ],
       "theme": "network",
       "teaserText": "Research in cognitive neuroscience and computational approaches: my experience, current projects, methods, and outputs, all on one page.",
-      "teaserButton": "Open my research page →"
+      "teaserButton": "Open my research page →",
+      "page": true
     },
     {
       "type": "section",
