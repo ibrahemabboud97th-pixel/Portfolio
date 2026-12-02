@@ -258,12 +258,12 @@
             {
               "label": "ORCID: 0000-0001-7927-5020 ↗",
               "href": "https://orcid.org/0000-0001-7927-5020",
-              "style": "teal"
+              "style": "primary"
             },
             {
               "label": "LinkedIn ↗",
               "href": "https://www.linkedin.com/in/ibrahem-abboud-80a1101bb",
-              "style": "outline"
+              "style": "ghost"
             }
           ],
           "teaser": true
