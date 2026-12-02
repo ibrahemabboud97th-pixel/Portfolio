@@ -145,6 +145,33 @@
     },
     {
       "type": "section",
+      "id": "education",
+      "nav": "Education",
+      "visible": true,
+      "bg": "alt",
+      "eyebrow": "",
+      "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
+      "subtitle": "",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
+        },
+        {
+          "type": "stats",
+          "columns": "4",
+          "items": [
+            {
+              "kicker": "",
+              "value": "2015 - 2022",
+              "label": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "section",
       "id": "clinical",
       "nav": "Clinical",
       "visible": true,
@@ -1582,33 +1609,6 @@
         }
       ],
       "theme": "neuro"
-    },
-    {
-      "type": "section",
-      "id": "education",
-      "nav": "Education",
-      "visible": true,
-      "bg": "alt",
-      "eyebrow": "",
-      "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
-      "subtitle": "",
-      "blocks": [
-        {
-          "type": "text",
-          "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
-        },
-        {
-          "type": "stats",
-          "columns": "4",
-          "items": [
-            {
-              "kicker": "",
-              "value": "2015 - 2022",
-              "label": ""
-            }
-          ]
-        }
-      ]
     },
     {
       "type": "contact",
