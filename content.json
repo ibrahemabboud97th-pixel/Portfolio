@@ -149,24 +149,13 @@
       "nav": "Education",
       "visible": true,
       "bg": "alt",
-      "eyebrow": "",
-      "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
-      "subtitle": "",
+      "eyebrow": "Education",
+      "title": "Doctor of Medicine (MD)",
+      "subtitle": "Latakia University (formerly Tishreen University)",
       "blocks": [
         {
           "type": "text",
-          "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
-        },
-        {
-          "type": "stats",
-          "columns": "4",
-          "items": [
-            {
-              "kicker": "",
-              "value": "2015 - 2022",
-              "label": ""
-            }
-          ]
+          "text": "**2015 - 2022**\nFinal grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
         }
       ]
     },
@@ -189,7 +178,8 @@
               "text": "Perioperative care for diverse surgical cases, with a focus on neuropharmacology and preoperative optimization for patients with neurological or psychiatric conditions.",
               "images": [],
               "links": [],
-              "id": "residency-begins"
+              "id": "residency-begins",
+              "facts": []
             },
             {
               "date": "Ongoing",
@@ -197,7 +187,8 @@
               "text": "Daily neurological assessment of neurocritical patients (stroke, TBI), managing delirium and sedation-related altered consciousness; supervising first-year residents and protocol adherence.",
               "images": [],
               "links": [],
-              "id": "neuro-icu-surgical-icu"
+              "id": "neuro-icu-surgical-icu",
+              "facts": []
             },
             {
               "date": "Ongoing",
@@ -205,7 +196,8 @@
               "text": "Multiple-trauma cases with neurological and vital assessment in the surgical emergency department.",
               "images": [],
               "links": [],
-              "id": "emergency-on-call"
+              "id": "emergency-on-call",
+              "facts": []
             },
             {
               "date": "Hospital initiatives",
@@ -213,7 +205,8 @@
               "text": "Contributed to the pre-operative preparation form and hospital-specific protocols for surgical preparation.",
               "images": [],
               "links": [],
-              "id": "protocols-forms"
+              "id": "protocols-forms",
+              "facts": []
             }
           ],
           "pages": true
@@ -231,7 +224,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "id": "procedures-volume"
+              "id": "procedures-volume",
+              "facts": []
             },
             {
               "icon": "🎓",
@@ -241,7 +235,8 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "id": "teaching"
+              "id": "teaching",
+              "facts": []
             },
             {
               "icon": "🧠",
@@ -251,10 +246,12 @@
               "layout": "grid",
               "cols": "3",
               "links": [],
-              "id": "looking-ahead"
+              "id": "looking-ahead",
+              "facts": []
             }
           ],
-          "pages": true
+          "pages": true,
+          "filters": []
         },
         {
           "type": "gallery",
