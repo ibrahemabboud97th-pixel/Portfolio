@@ -80,7 +80,7 @@
       "blocks": [
         {
           "type": "text",
-          "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints."
+          "text": ""
         },
         {
           "type": "chips",
@@ -1050,7 +1050,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Jul–Sep 2026",
@@ -1062,7 +1063,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Jul 2026",
@@ -1074,7 +1076,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Jun 2026",
@@ -1086,7 +1089,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Nov 2025",
@@ -1098,7 +1102,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Aug 2025",
@@ -1110,7 +1115,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Jul 2024",
@@ -1122,7 +1128,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Dec 2022",
@@ -1134,7 +1141,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Feb 2021",
@@ -1146,7 +1154,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "date": "Dec 2020",
@@ -1158,7 +1167,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "id": "tr-parliamentary-debate-trainers-training",
@@ -1170,7 +1180,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "id": "tr-dialogue-facilitation-training",
@@ -1182,7 +1193,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "id": "tr-management-project-training-for-civil-so",
@@ -1194,7 +1206,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             },
             {
               "id": "tr-psychosocial-support-parental-care-life-",
@@ -1206,7 +1219,8 @@
               "links": [],
               "layout": "grid",
               "cols": "3",
-              "body": ""
+              "body": "",
+              "facts": []
             }
           ],
           "pages": true
@@ -1226,9 +1240,11 @@
               "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years.",
               "images": [],
               "links": [],
-              "id": "doctor-of-medicine-md-latakia-university-formerl"
+              "id": "doctor-of-medicine-md-latakia-university-formerl",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "heading",
