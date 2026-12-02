@@ -253,14 +253,14 @@
       "visible": true,
       "bg": "plain",
       "eyebrow": "Research",
-      "title": "Neuroscience & molecular biology",
+      "title": "Neuroscience & Related Fields",
       "subtitle": "Projects, interests and outputs.",
       "blocks": [
         {
           "type": "callout",
           "style": "plain",
-          "title": "🔬 My research profile",
-          "text": "All my publications and research activity in one place.",
+          "title": "🔬 My research identity",
+          "text": "",
           "image": "",
           "buttons": [
             {
@@ -291,7 +291,8 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "igg-fusion-proteins-for-neurological-disease"
+              "id": "igg-fusion-proteins-for-neurological-disease",
+              "facts": []
             },
             {
               "tag": "In silico · 2026",
@@ -303,7 +304,8 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "novel-protein-design-for-acute-stroke"
+              "id": "novel-protein-design-for-acute-stroke",
+              "facts": []
             },
             {
               "tag": "Multi-center",
@@ -314,7 +316,8 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "global-neurotrauma-outcomes-study-spine"
+              "id": "global-neurotrauma-outcomes-study-spine",
+              "facts": []
             },
             {
               "tag": "Oncology",
@@ -325,7 +328,8 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "pediatric-oncology-records"
+              "id": "pediatric-oncology-records",
+              "facts": []
             },
             {
               "tag": "Publication · 2023",
@@ -336,7 +340,8 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "breast-cancer-awareness-on-the-syrian-coast"
+              "id": "breast-cancer-awareness-on-the-syrian-coast",
+              "facts": []
             },
             {
               "tag": "Next",
@@ -348,9 +353,11 @@
               "cols": "3",
               "links": [],
               "body": "",
-              "id": "neuromatch-based-research-project"
+              "id": "neuromatch-based-research-project",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "heading",
@@ -373,7 +380,8 @@
               "links": [],
               "body": "",
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             },
             {
               "id": "pub-global-spine",
@@ -385,7 +393,8 @@
               "links": [],
               "body": "",
               "layout": "grid",
-              "cols": "3"
+              "cols": "3",
+              "facts": []
             }
           ]
         },
@@ -403,23 +412,27 @@
               "text": "Annals of Medicine & Surgery, 2023.",
               "images": [],
               "links": [],
-              "id": "publication"
+              "id": "publication",
+              "facts": []
             },
             {
               "title": "🏅 Certificate of Appreciation",
               "text": "18th Scientific Conference, Faculty of Medicine, Latakia University, for research and scientific contributions.",
               "images": [],
               "links": [],
-              "id": "certificate-of-appreciation"
+              "id": "certificate-of-appreciation",
+              "facts": []
             },
             {
               "title": "🎤 Presentations",
               "text": "Oral presentation of the fusion protein review; participant at the 2nd Molecular Pathology Conference in Syria.",
               "images": [],
               "links": [],
-              "id": "presentations"
+              "id": "presentations",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "gallery",
