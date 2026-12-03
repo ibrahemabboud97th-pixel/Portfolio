@@ -540,11 +540,20 @@
           "images": []
         },
         {
+          "type": "heading",
+          "text": "Training, Research Skills and Methods"
+        },
+        {
           "type": "buttons",
           "items": [
             {
               "label": "Training",
               "href": "#Explore my research training ",
+              "style": "teal"
+            },
+            {
+              "label": "Skills",
+              "href": "#skills",
               "style": "teal"
             }
           ]
