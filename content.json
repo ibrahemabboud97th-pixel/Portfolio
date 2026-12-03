@@ -1251,27 +1251,6 @@
         },
         {
           "type": "heading",
-          "text": "Education"
-        },
-        {
-          "type": "cards",
-          "columns": "1",
-          "variant": "card",
-          "items": [
-            {
-              "date": "2015 – 2022 · Latakia",
-              "title": "Doctor of Medicine (MD), Latakia University (formerly Tishreen University)",
-              "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 3 academic years.",
-              "images": [],
-              "links": [],
-              "id": "doctor-of-medicine-md-latakia-university-formerl",
-              "facts": []
-            }
-          ],
-          "filters": []
-        },
-        {
-          "type": "heading",
           "text": "Reading & self-study"
         },
         {
