@@ -154,8 +154,22 @@
       "subtitle": "Latakia University (formerly Tishreen University)",
       "blocks": [
         {
-          "type": "text",
-          "text": "**2015 - 2022**\nFinal grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years."
+          "type": "cards",
+          "columns": "1",
+          "variant": "card",
+          "pages": false,
+          "filters": [],
+          "items": [
+            {
+              "title": "New card",
+              "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years.",
+              "images": [],
+              "facts": [],
+              "links": [],
+              "date": "2015 - 2022",
+              "id": "new-card"
+            }
+          ]
         },
         {
           "type": "gallery",
