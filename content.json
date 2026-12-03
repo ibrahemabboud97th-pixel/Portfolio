@@ -315,6 +315,21 @@
           "teaser": true
         },
         {
+          "type": "timeline",
+          "items": [
+            {
+              "date": "",
+              "title": "New step",
+              "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints.",
+              "body": "",
+              "images": [],
+              "links": [],
+              "facts": [],
+              "id": "new-step"
+            }
+          ]
+        },
+        {
           "type": "cards",
           "columns": "3",
           "variant": "card",
@@ -479,21 +494,6 @@
           "columns": "3",
           "emptyText": "",
           "images": []
-        },
-        {
-          "type": "timeline",
-          "items": [
-            {
-              "date": "",
-              "title": "New step",
-              "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints.",
-              "body": "",
-              "images": [],
-              "links": [],
-              "facts": [],
-              "id": "new-step"
-            }
-          ]
         }
       ],
       "theme": "network",
