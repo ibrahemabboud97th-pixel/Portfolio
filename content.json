@@ -316,15 +316,15 @@
         },
         {
           "type": "heading",
-          "text": "Timeline of my Research Path Progression."
+          "text": "Timeline of the Key Points in my Research Path Progression."
         },
         {
           "type": "timeline",
           "items": [
             {
-              "date": "2020",
-              "title": "New step",
-              "text": "I am a medical graduate of Latakia University (formerly Tishreen University) and an anesthesiology resident. Daily work in the operating room and the neuro-ICU gives me a firsthand view of how anesthetic agents modulate central nervous system function and how patients with stroke or TBI recover consciousness.\n\nThat clinical view drives my research: molecular strategies to cross the blood-brain barrier, computational models of neural circuits, and better neuromonitoring (such as EEG) in resource-limited hospitals.\n\nAlongside medicine, I co-founded a charity for cancer patients. It taught me that healthcare and humanitarian commitment are deeply intertwined, and that results are measured by what you achieve despite the constraints.",
+              "date": "2021",
+              "title": "First steps into research",
+              "text": "I took my first step toward research by attending introductory workshops on scientific research and its fundamentals. I then joined the Cancer Research Center at Latakia University and took part in its scientific activities and workshops.",
               "body": "",
               "images": [],
               "links": [],
@@ -332,14 +332,44 @@
               "id": "new-step"
             },
             {
-              "date": "",
-              "title": "New step",
-              "text": "",
+              "date": "2023",
+              "title": "First publication",
+              "text": "My first research paper was published as a co-author, in the field of oncology with the Cancer Research Center.",
               "body": "",
               "images": [],
               "links": [],
               "facts": [],
               "id": "new-step-2"
+            },
+            {
+              "date": "2023 - 2025",
+              "title": "Clinical training and a growing interest in the brain",
+              "text": "I began my clinical training as a resident in anesthesiology, resuscitation and intensive care. During this period, my interest in neuroscience and the study of consciousness grew. Despite limited resources and a weak supporting environment, I made use of every opportunity available.",
+              "body": "",
+              "images": [],
+              "links": [],
+              "facts": [],
+              "id": "clinical-training-and-a-growing-interest-in-the-"
+            },
+            {
+              "date": "2026",
+              "title": "Building the foundations",
+              "text": "I started developing myself through advanced training courses to gain the technical skills and scientific base needed to launch my future research goals in neuroscience. I am now planning in silico project ideas to apply and strengthen these skills. These are plans, and no project has been completed yet.",
+              "body": "",
+              "images": [],
+              "links": [],
+              "facts": [],
+              "id": "building-the-foundations"
+            },
+            {
+              "date": "Next",
+              "title": "Preparing for the next step of my research path",
+              "text": "The outputs of my work will be published in this section soon, once they are completed.",
+              "body": "",
+              "images": [],
+              "links": [],
+              "facts": [],
+              "id": "preparing-for-the-next-step-of-my-research-path"
             }
           ]
         },
