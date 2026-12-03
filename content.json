@@ -148,7 +148,7 @@
       "id": "education",
       "nav": "Education",
       "visible": true,
-      "bg": "alt",
+      "bg": "plain",
       "eyebrow": "Education",
       "title": "Doctor of Medicine (MD)",
       "subtitle": "Latakia University (formerly Tishreen University)",
