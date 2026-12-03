@@ -151,7 +151,7 @@
       "bg": "plain",
       "eyebrow": "Education",
       "title": "Doctor of Medicine (MD)",
-      "subtitle": "Latakia University (formerly Tishreen University)",
+      "subtitle": "",
       "blocks": [
         {
           "type": "cards",
@@ -161,7 +161,7 @@
           "filters": [],
           "items": [
             {
-              "title": "New card",
+              "title": "Latakia University (formerly Tishreen University)",
               "text": "Final grade 89.8%, ranked among the top 10 students of the cohort in 2 academic years.",
               "images": [],
               "facts": [],
