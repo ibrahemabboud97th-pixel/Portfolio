@@ -508,6 +508,16 @@
           "columns": "3",
           "emptyText": "",
           "images": []
+        },
+        {
+          "type": "buttons",
+          "items": [
+            {
+              "label": "Training",
+              "href": "#/s/training",
+              "style": "teal"
+            }
+          ]
         }
       ],
       "theme": "network",
