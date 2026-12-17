@@ -1654,15 +1654,8 @@
               "text": "Move to larger research labs to take my goals to the next level, building toward PhD research in cognitive neuroscience.",
               "images": [],
               "links": [],
-              "id": "neuroscience-research"
-            },
-            {
-              "icon": "⚡",
-              "title": "Applied neuromonitoring",
-              "text": "Bring EEG-based monitoring into the operating room and the ICU.",
-              "images": [],
-              "links": [],
-              "id": "applied-neuromonitoring"
+              "id": "neuroscience-research",
+              "facts": []
             },
             {
               "icon": "🌱",
@@ -1670,9 +1663,11 @@
               "text": "Keep expanding Ma'ak's model to other hospitals and governorates, and continue spreading medical and neuroscience knowledge.",
               "images": [],
               "links": [],
-              "id": "scaling-impact"
+              "id": "scaling-impact",
+              "facts": []
             }
-          ]
+          ],
+          "filters": []
         },
         {
           "type": "callout",
