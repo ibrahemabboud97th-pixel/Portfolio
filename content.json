@@ -1209,19 +1209,6 @@
               "facts": []
             },
             {
-              "date": "Nov 2025",
-              "cats": "clin",
-              "title": "Brain Stroke and Neuro ICU",
-              "text": "SAMS Institute · On-site · ASPECTS, mRS, NIHSS, intensive care for stroke patients.",
-              "id": "tr-brain-stroke-and-neuro-icu",
-              "images": [],
-              "links": [],
-              "layout": "grid",
-              "cols": "3",
-              "body": "",
-              "facts": []
-            },
-            {
               "date": "Aug 2025",
               "cats": "clin",
               "title": "Critical Care Course (24 hours)",
@@ -1340,6 +1327,10 @@
             }
           ],
           "pages": true
+        },
+        {
+          "type": "heading",
+          "text": "Research Interests"
         },
         {
           "type": "heading",
